@@ -20,6 +20,13 @@
 - Mashq: guruh yoki aralash fe’llar bo‘yicha kartochkalar, bilmaganlaringiz qayta so‘raladi.
 - “Yodladim” belgisi va 7 kunlik takrorlash rejasi: ertasiga va 3 kundan keyin takrorlash, 7-, 14- va 30-kuni aralash mashq.
 
+### Hayotda ishlatiladigan so‘zlar (`#/phrases`)
+
+- Kundalik hayotda eng ko‘p beriladigan 50 ta savol (*What did you say? Where are you going?* …).
+- Har biriga ikki xil qisqa javob: ijobiy (+) va salbiy (−), masalan *Where are you going? — To the shop. / Nowhere.*
+- Har bir savol yonida vaziyatni ko‘rsatadigan rasm, o‘zbekcha tarjima va tinglash tugmasi.
+- “Javoblarni yashirish” rejimi: avval javobni o‘zingiz o‘ylab ko‘rasiz, keyin ochasiz.
+
 Usul xotira bo‘yicha tadqiqotlarga asoslangan: kichik guruhlarga bo‘lish (Miller, 1956; Cowan, 2001), ovoz chiqarib aytish (MacLeod va boshq., 2010), eslash orqali o‘rganish (Roediger va Karpicke, 2006), oraliqli takrorlash (Cepeda va boshq., 2006) va aralash mashq (Rohrer va Taylor, 2007).
 
 ## Tuzilishi
@@ -31,6 +38,7 @@ app.js           yo‘nalish, qidiruv, talaffuz, fe’llar va mashq
 data/words.js    600 ta so‘z va rasm ma’lumotlari
 data/verbs.js    86 ta fe’l, guruhlar va 7 kunlik reja
 images/uNN/      har bir unit rasmlari (WebP)
+images/phrases/  kundalik savollar rasmlari (WebP)
 audio/w/         so‘zlar talaffuzi (MP3)
 audio/v/         fe’llarning uchala shakli (MP3)
 CREDITS.md       har bir rasmning muallifi va litsenziyasi

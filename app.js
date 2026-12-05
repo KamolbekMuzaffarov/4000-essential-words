@@ -1,11 +1,13 @@
 /* Essential Words 1 — picture vocabulary (units 1–30) and irregular verbs
-   Plain HTML/CSS/JS, hash routing: #/ (home), #/unit/N, #/unit/N/w/M, #/verbs, #/verbs/<group> */
+   Plain HTML/CSS/JS, hash routing: #/ (home), #/unit/N, #/unit/N/w/M, #/verbs, #/verbs/<group>,
+   #/phrases, #/phrases/N (everyday questions with short positive and negative answers) */
 (() => {
   "use strict";
 
   const UNITS = window.WORDS || [];
   const WORD_TOTAL = UNITS.reduce((n, u) => n + u.words.length, 0);
   const VERBS = window.VERBS || { stages: [], plan: [] };
+  const PHRASES = window.PHRASES || [];
   const main = document.getElementById("main");
   const nav = document.getElementById("unitnav");
   const dlg = document.getElementById("practice");
@@ -190,6 +192,14 @@
           <span class="promo__go">Yodlashni boshlash ${icon("right")}</span>
         </span>
       </a>
+      ${PHRASES.length ? `<a class="promo promo--phrases" href="#/phrases">
+        <span class="promo__sample" lang="en" aria-hidden="true">Where? <mark>Nowhere.</mark></span>
+        <span class="promo__body">
+          <span class="promo__title">Hayotda ishlatiladigan so‘zlar</span>
+          <span class="promo__text">Kundalik ${PHRASES.length} ta savol va ularga ikki xil qisqa javob: ijobiy va salbiy. Har biri rasm, o‘zbekcha tarjima va talaffuz bilan.</span>
+          <span class="promo__go">Ko‘rish ${icon("right")}</span>
+        </span>
+      </a>` : ""}
       <section class="toc" aria-labelledby="toc-title">
         <div class="toc__head">
           <h2 class="toc__title" id="toc-title">Unitlar</h2>
@@ -219,6 +229,75 @@
         <ol class="cards">${cards}</ol>
         <nav class="pager" aria-label="Boshqa unitlar">${prev}${next}</nav>
       </section>`;
+  }
+
+  /* ---------- everyday questions ---------- */
+  let phide = store.get("ew1-phrases-hide") === "1";
+
+  const answerHTML = (kind, a, uz) => `
+      <li class="ans ans--${kind}">
+        <span class="ans__sign" aria-hidden="true">${kind === "yes" ? "+" : "−"}</span>
+        <span class="sr-only">${kind === "yes" ? "Ijobiy javob:" : "Salbiy javob:"}</span>
+        <span class="ans__text"><span class="ans__en" lang="en">${esc(a)}</span><span class="ans__uz" lang="uz">${esc(uz)}</span></span>
+        ${sayButton("say", "", a, `Tinglash: ${a}`)}
+      </li>`;
+
+  function phraseHTML(p, i) {
+    const img = p.img;
+    const media = img
+      ? `<img src="${esc(img.src)}" alt="" width="${img.w}" height="${img.h}" ${i < 3 ? "" : 'loading="lazy"'} decoding="async">
+         <a class="card__credit" href="${esc(img.source)}" target="_blank" rel="noopener noreferrer"
+            title="${esc(img.title)}&#10;${esc(img.artist || "Wikimedia Commons")}, ${esc(img.license)}"
+            aria-label="Rasm manbasi: ${esc(img.license)}, ${esc(img.artist || "Wikimedia Commons")}">${icon("image")}</a>`
+      : "";
+    return `
+      <article class="phrase" id="p-${p.n}" aria-labelledby="p-${p.n}-q">
+        <figure class="phrase__media">${media}</figure>
+        <div class="phrase__body">
+          <div class="phrase__head">
+            <span class="card__n">${p.n}</span>
+            <h2 class="phrase__q" id="p-${p.n}-q" lang="en" tabindex="-1"><span>${esc(p.q)}</span></h2>
+            ${sayButton("say", "", p.q, `Tinglash: ${p.q}`)}
+          </div>
+          <p class="phrase__uz" lang="uz">${esc(p.uz)}</p>
+          <div class="phrase__answers">
+            <ul class="ans-list">${answerHTML("yes", p.yes, p.yesUz)}${answerHTML("no", p.no, p.noUz)}</ul>
+            <button class="phrase__reveal" type="button" data-action="preveal">${icon("eye")}<span>Javobni o‘ylab ko‘ring, keyin bosing</span></button>
+          </div>
+        </div>
+      </article>`;
+  }
+
+  function phrasesHTML() {
+    return `
+      <section class="phrases${phide ? " is-hiding" : ""}" aria-labelledby="phrases-title">
+        <header class="unit__head phrases__head">
+          <div>
+            <h1 class="unit__title phrases__title view-heading" id="phrases-title" tabindex="-1">Hayotda ishlatiladigan so‘zlar</h1>
+            <p class="phrases__lead">Kundalik hayotda eng ko‘p beriladigan ${PHRASES.length} ta savol. Har biriga ikki xil qisqa javob bor: <b class="tag tag--yes">+ ijobiy</b> va <b class="tag tag--no">− salbiy</b>. Rasm savol qaysi vaziyatda berilishini ko‘rsatadi.</p>
+          </div>
+          <div class="unit__tools">
+            <button class="toggle" type="button" data-action="phide" aria-pressed="${phide}">${icon(phide ? "eye" : "eyeOff")}<span>${phide ? "Javoblarni ko‘rsatish" : "Javoblarni yashirish"}</span></button>
+          </div>
+        </header>
+        <aside class="phrases__tip">
+          <p><b>Esda tuting:</b> qisqa salbiy javoblar inkor so‘z bilan beriladi: <span lang="en"><i>nothing</i></span> (hech narsa), <span lang="en"><i>nobody / no one</i></span> (hech kim), <span lang="en"><i>nowhere</i></span> (hech qayerda), <span lang="en"><i>never</i></span> (hech qachon). Ular bilan <span lang="en"><i>not</i></span> ishlatilmaydi: <span lang="en"><i>I saw nothing</i></span> = <span lang="en"><i>I didn’t see anything</i></span>.</p>
+        </aside>
+        <ol class="phrase-list">${PHRASES.map((p, i) => `<li>${phraseHTML(p, i)}</li>`).join("")}</ol>
+        <nav class="pager" aria-label="Boshqa bo‘limlar"><a class="pager__prev" href="#/">${icon("left")}Bosh sahifa</a><a class="pager__next" href="#/verbs">Noto‘g‘ri fe’llar${icon("right")}</a></nav>
+      </section>`;
+  }
+
+  function applyPhraseHide() {
+    const sec = main.querySelector(".phrases");
+    if (!sec) return;
+    sec.classList.toggle("is-hiding", phide);
+    sec.querySelectorAll(".phrase.is-open").forEach((el) => el.classList.remove("is-open"));
+    const t = sec.querySelector('[data-action="phide"]');
+    if (t) {
+      t.setAttribute("aria-pressed", String(phide));
+      t.innerHTML = `${icon(phide ? "eye" : "eyeOff")}<span>${phide ? "Javoblarni ko‘rsatish" : "Javoblarni yashirish"}</span>`;
+    }
   }
 
   /* ---------- irregular verbs ---------- */
@@ -537,6 +616,11 @@
       const unit = Number(m[1]);
       if (unit >= 1 && unit <= UNITS.length) return { view: "unit", unit, word: m[2] ? Number(m[2]) : null };
     }
+    const ph = h.match(/^#\/phrases(?:\/(\d{1,2}))?\/?$/);
+    if (ph && PHRASES.length) {
+      const n = ph[1] ? Number(ph[1]) : null;
+      return { view: "phrases", item: n && n >= 1 && n <= PHRASES.length ? n : null };
+    }
     const v = h.match(/^#\/verbs(?:\/([a-z0-9]+))?\/?$/);
     if (v && GROUPS.length) return { view: "verbs", group: v[1] && GROUP[v[1]] ? v[1] : null };
     return { view: "home" };
@@ -552,22 +636,23 @@
         a.removeAttribute("aria-current");
       }
     });
-    const vl = document.querySelector(".masthead__link");
-    if (vl) {
-      if (route.view === "verbs") vl.setAttribute("aria-current", "page");
-      else vl.removeAttribute("aria-current");
-    }
+    document.querySelectorAll(".masthead__link[data-view]").forEach((l) => {
+      if (route.view === l.dataset.view) l.setAttribute("aria-current", "page");
+      else l.removeAttribute("aria-current");
+    });
   }
 
   let lastView = "";
   function update(route) {
     const sameVerbs = route.view === "verbs" && lastView === "verbs" && main.querySelector(".verbs");
     if (!sameVerbs) {
-      main.innerHTML = route.view === "unit" ? unitHTML(route.unit) : route.view === "verbs" ? verbsHTML() : homeHTML();
+      main.innerHTML = route.view === "unit" ? unitHTML(route.unit) : route.view === "verbs" ? verbsHTML()
+        : route.view === "phrases" ? phrasesHTML() : homeHTML();
     }
     lastView = route.view;
     document.title = route.view === "unit" ? `Unit ${route.unit} — Essential Words 1`
       : route.view === "verbs" ? "Noto‘g‘ri fe’llar — Essential Words 1"
+      : route.view === "phrases" ? "Hayotda ishlatiladigan so‘zlar — Essential Words 1"
       : "Essential Words 1 — rasmli lug‘at";
     markNav(route);
     if (route.view === "unit") applyQuiz();
@@ -575,6 +660,10 @@
       const card = document.getElementById(`w-${route.unit}-${route.word}`);
       card?.classList.add("is-target");
       card?.scrollIntoView({ block: "center" });
+    } else if (route.view === "phrases" && route.item) {
+      const el = document.getElementById(`p-${route.item}`);
+      el?.classList.add("is-target");
+      el?.scrollIntoView({ block: "center" });
     } else if (route.view === "verbs" && route.group) {
       main.querySelectorAll(".vgroup.is-target").forEach((el) => el.classList.remove("is-target"));
       const g = document.getElementById(`g-${route.group}`);
@@ -590,6 +679,8 @@
       ? document.querySelector(`#w-${route.unit}-${route.word} .card__word`)
       : route.view === "verbs" && route.group
         ? document.getElementById(`g-${route.group}-title`)
+        : route.view === "phrases" && route.item
+          ? document.getElementById(`p-${route.item}-q`)
         : main.querySelector(".view-heading");
     target?.focus({ preventScroll: true });
   }
@@ -598,7 +689,7 @@
   function render() {
     const route = parseRoute();
     stopAudio();
-    if (first) { first = false; update(route); if (route.word || route.group) focusAfter(route); return; }
+    if (first) { first = false; update(route); if (route.word || route.group || route.item) focusAfter(route); return; }
     const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
     const inPage = route.view === "verbs" && lastView === "verbs";
     if (!document.startViewTransition || reduce || inPage) { update(route); focusAfter(route); return; }
@@ -625,6 +716,13 @@
     } else if (action === "shuffle") {
       const box = document.getElementById("featured");
       if (box) box.innerHTML = featuredHTML();
+    } else if (action === "phide") {
+      phide = !phide;
+      store.set("ew1-phrases-hide", phide ? "1" : "0");
+      applyPhraseHide();
+    } else if (action === "preveal") {
+      act.closest(".phrase")?.classList.add("is-open");
+      act.closest(".phrase")?.querySelector(".ans .say")?.focus({ preventScroll: true });
     } else if (action === "vtest") {
       vtest = !vtest;
       store.set("ew1-verbs-test", vtest ? "1" : "0");

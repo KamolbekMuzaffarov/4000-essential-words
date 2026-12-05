@@ -604,3 +604,58 @@ All pictures come from Wikimedia Commons and are used under the licence shown fo
 | 30 | scan | [Binoculars 25x100.jpg](https://commons.wikimedia.org/wiki/File:Binoculars_25x100.jpg) | Ante Perkovic | CC BY-SA 3.0 |
 | 30 | section | [Oranges - whole-halved-segment.jpg](https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg) | Ivar Leidus | CC BY-SA 4.0 |
 | 30 | surface | [Yellow leaf floating next to water volcano, Alameda dos Oceanos, Parque das Nações, Lisbon, Portugal julesvernex2-3.jpg](https://commons.wikimedia.org/wiki/File:Yellow_leaf_floating_next_to_water_volcano,_Alameda_dos_Oceanos,_Parque_das_Na%C3%A7%C3%B5es,_Lisbon,_Portugal_julesvernex2-3.jpg) | Jules Verne Times Two | CC BY-SA 4.0 |
+
+## Hayotda ishlatiladigan so‘zlar / Everyday questions
+
+| # | Question | File | Author | Licence |
+| --- | --- | --- | --- | --- |
+| 1 | What did you say? | [Let me tell you a secret.jpg](https://commons.wikimedia.org/wiki/File:Let_me_tell_you_a_secret.jpg) | Ed Yourdon | CC BY-SA 2.0 |
+| 2 | Where are you going? | [Asian man and duffel (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Asian_man_and_duffel_(Unsplash).jpg) | chuttersnap chuttersnap | CC0 |
+| 3 | What do you want? | [Waitress taking an order.jpg](https://commons.wikimedia.org/wiki/File:Waitress_taking_an_order.jpg) | photo taken by flickr user alan.light | CC BY 2.0 |
+| 4 | Who are you looking for? | [Germany - Man - Chordata - Mammalia - Animalia (4890350999).jpg](https://commons.wikimedia.org/wiki/File:Germany_-_Man_-_Chordata_-_Mammalia_-_Animalia_(4890350999).jpg) | CGP Grey | CC BY 2.0 |
+| 5 | Are you hungry? | [Boy eating sandwich (520732).jpg](https://commons.wikimedia.org/wiki/File:Boy_eating_sandwich_(520732).jpg) | Stephen Ausmus for the United States Department of Agriculture | Public domain |
+| 6 | Do you like coffee? | [Woman drinks coffee on a balcony.jpg](https://commons.wikimedia.org/wiki/File:Woman_drinks_coffee_on_a_balcony.jpg) | Shixart1985 | CC BY 2.0 |
+| 7 | Can you help me? | [Volunteer helping senior.jpg](https://commons.wikimedia.org/wiki/File:Volunteer_helping_senior.jpg) | 梁柏堅 Pakkin Leung | CC BY 4.0 |
+| 8 | Are you busy? | [Man at a laptop in an office (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Man_at_a_laptop_in_an_office_(Unsplash).jpg) | Bench Accounting benchaccounting | CC0 |
+| 9 | Is everything OK? | [Best friends holiday.jpg](https://commons.wikimedia.org/wiki/File:Best_friends_holiday.jpg) | Decha Aulia | CC BY-SA 4.0 |
+| 10 | Did you call me? | [Woman talks on phone while sitting at a table in an outdoor cafe during the day.jpg](https://commons.wikimedia.org/wiki/File:Woman_talks_on_phone_while_sitting_at_a_table_in_an_outdoor_cafe_during_the_day.jpg) | Shixart1985 | CC BY 2.0 |
+| 11 | Have you eaten? | [Family eating meal.jpg](https://commons.wikimedia.org/wiki/File:Family_eating_meal.jpg) | National Cancer Institute | Public domain |
+| 12 | Where were you? | [Happy man in a rainy day.jpg](https://commons.wikimedia.org/wiki/File:Happy_man_in_a_rainy_day.jpg) | Ed Yourdon from New York City, USA | CC BY-SA 2.0 |
+| 13 | Who called? | [Telefon BW 2012-02-18 13-44-32.JPG](https://commons.wikimedia.org/wiki/File:Telefon_BW_2012-02-18_13-44-32.JPG) | Berthold Werner | CC BY-SA 3.0 |
+| 14 | What happened? | [Pretty Girl Shock and Awe.jpg](https://commons.wikimedia.org/wiki/File:Pretty_Girl_Shock_and_Awe.jpg) | D. Sharon Pruitt from Hill Air Force Base, Utah, USA | CC BY 2.0 |
+| 15 | How are you? | [Two men shaking hands on the red carpet at the coronation of the Amayanabo of Opobo, 2026.jpg](https://commons.wikimedia.org/wiki/File:Two_men_shaking_hands_on_the_red_carpet_at_the_coronation_of_the_Amayanabo_of_Opobo,_2026.jpg) | TopmanJnr1 | CC BY 4.0 |
+| 16 | Do you have time? | [Junghans Mega.jpg](https://commons.wikimedia.org/wiki/File:Junghans_Mega.jpg) | J. Lunau | CC BY-SA 3.0 |
+| 17 | Is anyone here? | [Mostly Empty Living Room (30977076047).jpg](https://commons.wikimedia.org/wiki/File:Mostly_Empty_Living_Room_(30977076047).jpg) | Paulo O from Halifax, Canada | CC BY 2.0 |
+| 18 | Did you see anything? | [Black cat in the dark.jpg](https://commons.wikimedia.org/wiki/File:Black_cat_in_the_dark.jpg) | Snapdragon66 | CC BY-SA 4.0 |
+| 19 | Are you ready? | [Team Yokota welcomes runners for 45th Annual Frostbite Road Race (9485756).jpg](https://commons.wikimedia.org/wiki/File:Team_Yokota_welcomes_runners_for_45th_Annual_Frostbite_Road_Race_(9485756).jpg) | U.S. Air Force photo by Senior Airman Samantha White | Public domain |
+| 20 | Can I come in? | [Knocking on doors (50212006202).jpg](https://commons.wikimedia.org/wiki/File:Knocking_on_doors_(50212006202).jpg) | Oregon Department of Transportation | CC BY 2.0 |
+| 21 | Do you understand? | [Teacher and whiteboard.jpg](https://commons.wikimedia.org/wiki/File:Teacher_and_whiteboard.jpg) | Risinghope23 | CC BY-SA 4.0 |
+| 22 | Do you speak English? | [Tourists on Silver Street Bridge - geograph.org.uk - 6052212.jpg](https://commons.wikimedia.org/wiki/File:Tourists_on_Silver_Street_Bridge_-_geograph.org.uk_-_6052212.jpg) | John Sutton | CC BY-SA 2.0 |
+| 23 | Is it far? | [Long road into the mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Long_road_into_the_mountains_(Unsplash).jpg) | Bruno Bergher bbergher | CC0 |
+| 24 | Are you tired? | [Stretchy Laurie!.jpg](https://commons.wikimedia.org/wiki/File:Stretchy_Laurie!.jpg) | essers | CC BY 2.0 |
+| 25 | Did you like the film? | [061217-N-0336C-052 Sailors watch the Christmas film "Elf".jpg](https://commons.wikimedia.org/wiki/File:061217-N-0336C-052_Sailors_watch_the_Christmas_film_%22Elf%22.jpg) | U.S. Navy photo by Mass Communication Specialist 2nd Class Arturo Chavez | Public domain |
+| 26 | Do you want some tea? | [Suhyeon Choi 2017-01-19 (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Suhyeon_Choi_2017-01-19_(Unsplash).jpg) | Suhyeon Choi choisyeon | CC0 |
+| 27 | Is this seat free? | [Empty seats on bus.jpg](https://commons.wikimedia.org/wiki/File:Empty_seats_on_bus.jpg) | lurkingherern | CC BY 4.0 |
+| 28 | Can you hear me? | [Hand on ear.jpg](https://commons.wikimedia.org/wiki/File:Hand_on_ear.jpg) | JoanDragonfly | CC BY-SA 2.0 |
+| 29 | Have you finished? | [Hand-writing-exam-classroom.jpg](https://commons.wikimedia.org/wiki/File:Hand-writing-exam-classroom.jpg) | Alison wood | CC BY 3.0 |
+| 30 | Are you coming? | [US Navy 060215-N-6843I-318 Family and friends wave goodbye to crew members stationed aboard the amphibious assault ship USS Peleliu (LHA 5).jpg](https://commons.wikimedia.org/wiki/File:US_Navy_060215-N-6843I-318_Family_and_friends_wave_goodbye_to_crew_members_stationed_aboard_the_amphibious_assault_ship_USS_Peleliu_(LHA_5).jpg) | U.S. Navy photo by Journalist 3rd Class S. C. Irwin | Public domain |
+| 31 | Who's there? | [Motel door peephole.jpg](https://commons.wikimedia.org/wiki/File:Motel_door_peephole.jpg) | Panamitsu | CC BY-SA 4.0 |
+| 32 | What are you doing? | [Man makes coffee in a small kitchen with wooden shelves and various kitchen tools.jpg](https://commons.wikimedia.org/wiki/File:Man_makes_coffee_in_a_small_kitchen_with_wooden_shelves_and_various_kitchen_tools.jpg) | Shixart1985 | CC BY 2.0 |
+| 33 | When will you come? | [Desk calendar 2022 July 11 - 03-53PM.jpeg](https://commons.wikimedia.org/wiki/File:Desk_calendar_2022_July_11_-_03-53PM.jpeg) | Nesnad | CC BY 4.0 |
+| 34 | Do you need anything? | [Fasting 4-Fasting-a-glass-of-water-on-an-empty-plate.jpg](https://commons.wikimedia.org/wiki/File:Fasting_4-Fasting-a-glass-of-water-on-an-empty-plate.jpg) | Dr Jean Fortunet | CC BY-SA 3.0 |
+| 35 | Is it raining? | [People with umbrellas in the United Kingdom.jpg](https://commons.wikimedia.org/wiki/File:People_with_umbrellas_in_the_United_Kingdom.jpg) | StephenWright | CC BY-SA 3.0 |
+| 36 | Are you sure? | [Thinking man.jpg](https://commons.wikimedia.org/wiki/File:Thinking_man.jpg) | Hussein Afzal | CC0 |
+| 37 | Did you sleep well? | [Human sleeping on a bed with a dog.jpg](https://commons.wikimedia.org/wiki/File:Human_sleeping_on_a_bed_with_a_dog.jpg) | Edralis | CC BY-SA 3.0 |
+| 38 | Have you been here before? | [Chile-02849 - Ahu Vai Uri (49072763176).jpg](https://commons.wikimedia.org/wiki/File:Chile-02849_-_Ahu_Vai_Uri_(49072763176).jpg) | Dennis G. Jarvis | CC BY-SA 2.0 |
+| 39 | Can you drive? | [Young woman sits in a car, contemplating life as sunset light filters through the windshield on an outdoor road.jpg](https://commons.wikimedia.org/wiki/File:Young_woman_sits_in_a_car,_contemplating_life_as_sunset_light_filters_through_the_windshield_on_an_outdoor_road.jpg) | Shixart1985 | CC BY 2.0 |
+| 40 | Is he at home? | [Rome (Italy), Door -- 2013 -- 3558.jpg](https://commons.wikimedia.org/wiki/File:Rome_(Italy),_Door_--_2013_--_3558.jpg) | Dietmar Rabich | CC BY-SA 4.0 |
+| 41 | Do you know her? | [Photographer Friends (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Photographer_Friends_(Unsplash).jpg) | Katie Treadway katietreadway | CC0 |
+| 42 | Are you lost? | [Tourist looking for information at Calouste Gulbenkian Museum (29932082462).jpg](https://commons.wikimedia.org/wiki/File:Tourist_looking_for_information_at_Calouste_Gulbenkian_Museum_(29932082462).jpg) | Pedro Ribeiro Simões from Lisboa, Portugal | CC BY 2.0 |
+| 43 | Is it expensive? | [Shop window display in Córdoba (Spain), Feb 2014.jpg](https://commons.wikimedia.org/wiki/File:Shop_window_display_in_C%C3%B3rdoba_(Spain),_Feb_2014.jpg) | Karl432 | CC BY-SA 4.0 |
+| 44 | Is the shop open? | [Rothenburg ShopDoor.jpg](https://commons.wikimedia.org/wiki/File:Rothenburg_ShopDoor.jpg) | KaiBorgeest | CC BY-SA 3.0 |
+| 45 | Did you buy anything? | [Shopping addiction AI.jpg](https://commons.wikimedia.org/wiki/File:Shopping_addiction_AI.jpg) | Bing Image Creator | Public domain |
+| 46 | Can I use your phone? | [Hand holding smartphone with blank white screen.jpg](https://commons.wikimedia.org/wiki/File:Hand_holding_smartphone_with_blank_white_screen.jpg) | Santeri Viinamäki | CC BY-SA 4.0 |
+| 47 | Are you angry with me? | [Angry woman.jpg](https://commons.wikimedia.org/wiki/File:Angry_woman.jpg) | Lara604 | CC BY 2.0 |
+| 48 | Do you want to go out? | [Walking the dog 7th Brigade Park Chermside P1290437.jpg](https://commons.wikimedia.org/wiki/File:Walking_the_dog_7th_Brigade_Park_Chermside_P1290437.jpg) | John Robert McPherson | CC BY-SA 4.0 |
+| 49 | What's wrong? | [Headache touching forehead.jpg](https://commons.wikimedia.org/wiki/File:Headache_touching_forehead.jpg) | Jose Navarro | CC BY 2.0 |
+| 50 | Did anybody come? | [Doorbell misplaced (2574417351).jpg](https://commons.wikimedia.org/wiki/File:Doorbell_misplaced_(2574417351).jpg) | Neosnaps | CC BY 2.0 |

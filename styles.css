@@ -732,6 +732,111 @@ mark {
 }
 .promo:hover .promo__go { text-decoration-color: var(--rule-red); }
 
+.promo--phrases { border-left-color: var(--pen); margin-top: calc(-1 * clamp(1.5rem, 4vw, 2.75rem)); }
+.promo--phrases:hover { border-left-color: var(--pen); }
+.promo--phrases .promo__sample { font-size: clamp(1.8rem, 5vw, 3.2rem); }
+
+/* ---------- everyday questions page ---------- */
+.phrases__title { font-size: clamp(2.1rem, 6vw, 3.9rem); text-wrap: balance; }
+.phrases__lead { margin: .75rem 0 0; max-width: 40rem; color: var(--muted); text-wrap: pretty; }
+.tag { padding: 0 .3em; border-radius: 3px; font-weight: 700; white-space: nowrap; }
+.tag--yes { background: #DDF1E2; color: #1F6B3A; }
+.tag--no { background: #FBE1E4; color: #A3273A; }
+.phrases__tip {
+  margin: 0 0 clamp(1.25rem, 3vw, 2rem);
+  padding: .8rem 1rem;
+  background: #FFFBE0;
+  border: 1px solid #EBD98A;
+  border-radius: 6px;
+  max-width: 52rem;
+}
+.phrases__tip p { margin: 0; text-wrap: pretty; }
+.phrase-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 30rem), 1fr));
+  gap: 1rem;
+}
+.phrase {
+  display: grid;
+  grid-template-columns: minmax(7.5rem, 38%) minmax(0, 1fr);
+  height: 100%;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.phrase__media { position: relative; margin: 0; min-height: 11rem; background: #EEF1EC; }
+.phrase__media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.phrase__body { display: flex; flex-direction: column; gap: .2rem; padding: .7rem .85rem .8rem; border-left: 2px solid var(--rule-red); }
+.phrase__head { display: flex; align-items: flex-start; gap: .45rem; }
+.phrase__head .card__n { padding-top: .3rem; }
+.phrase__head .say { margin-left: auto; flex: none; }
+.phrase__q { margin: 0; min-width: 0; font-size: 1.25rem; font-weight: 800; font-stretch: 108%; line-height: 1.25; }
+.phrase__q span {
+  padding-inline: .15em;
+  background: linear-gradient(176deg, transparent 0 46%, var(--highlight) 47% 90%, transparent 91%);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+.phrase__uz { margin: 0 0 .35rem; font-family: var(--font-hand); font-size: 1.35rem; font-weight: 600; line-height: 1.2; color: var(--pen); }
+.phrase__answers { position: relative; margin-top: auto; }
+.ans-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .4rem; }
+.ans {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .55rem;
+  padding: .35rem .4rem .35rem .45rem;
+  border-radius: 5px;
+}
+.ans--yes { background: #EEF8F0; }
+.ans--no { background: #FDEEF0; }
+.ans__sign {
+  display: grid;
+  place-items: center;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 50%;
+  font-weight: 900;
+  color: #fff;
+}
+.ans--yes .ans__sign { background: #2E8B4E; }
+.ans--no .ans__sign { background: #C9394F; }
+.ans__text { display: grid; line-height: 1.2; }
+.ans__en { font-weight: 700; }
+.ans__uz { font-family: var(--font-hand); font-size: 1.2rem; font-weight: 600; color: var(--pen); }
+.ans .say { width: 1.9rem; height: 1.9rem; background: rgb(255 255 255 / .7); }
+.phrase__reveal {
+  position: absolute;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: .4rem;
+  padding: .5rem;
+  border: 1px dashed rgb(29 63 166 / .45);
+  border-radius: 5px;
+  background: #F3F6FD;
+  color: var(--pen);
+  font: inherit;
+  font-size: .9rem;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+}
+.phrase__reveal:hover { border-style: solid; }
+.is-hiding .phrase:not(.is-open) .phrase__reveal { display: flex; }
+.is-hiding .phrase:not(.is-open) .ans-list { visibility: hidden; }
+.phrase.is-target { outline: 3px solid var(--ink); outline-offset: 2px; }
+@media (max-width: 520px) {
+  .phrase { grid-template-columns: 1fr; }
+  .phrase__media { min-height: 0; aspect-ratio: 16 / 9; }
+  .phrase__body { border-left: 0; border-top: 2px solid var(--rule-red); }
+}
+
 /* ---------- irregular verbs page ---------- */
 .verbs__head {
   display: grid;
@@ -1034,7 +1139,8 @@ dialog:modal { overscroll-behavior: contain; }
 @media (max-width: 760px) {
   html { scroll-padding-top: 8rem; }
   .masthead__inner { flex-wrap: wrap; gap: .5rem; padding-block: .5rem; }
-  .masthead__link { order: 2; margin-left: auto; }
+  .masthead__link { order: 2; }
+  .masthead__link--first { margin-left: auto; }
   .unitnav { order: 3; flex-basis: 100%; }
   .hero { grid-template-columns: 1fr; }
   .hero__stage .card { rotate: 0deg; }
@@ -1102,7 +1208,7 @@ dialog:modal { overscroll-behavior: contain; }
 @media (forced-colors: active) {
   .unitnav__list a[aria-current="page"]::after,
   .masthead__link[aria-current="page"]::after { border-block-end-color: CanvasText; }
-  .card__word span, .practice__v1 span { background: none; text-decoration: underline; }
+  .card__word span, .practice__v1 span, .phrase__q span { background: none; text-decoration: underline; }
   mark { background: Mark; color: MarkText; }
   .vprogress__bar span, .practice__meter span { background: CanvasText; }
   .vgroup.is-done .vgroup__name::after { background: CanvasText; }
