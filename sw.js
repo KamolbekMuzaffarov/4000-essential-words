@@ -1,8 +1,8 @@
 /* Offline support. Pages, code and word data come from the network first, so words pushed
    to GitHub show up on the next open; pictures and audio are served from cache and refreshed
    in the background. */
-const VERSION = "ew1-v2";
-const CORE = ["./", "index.html", "styles.css", "app.js", "data/words.js", "data/verbs.js", "data/phrases.js", "favicon.svg", "manifest.webmanifest", "icons/icon-192.png"];
+const VERSION = "ew1-v3";
+const CORE = ["./", "index.html", "styles.css", "app.js", "data/words.js", "data/verbs.js", "data/phrases.js", "data/vocab.js", "favicon.svg", "manifest.webmanifest", "icons/icon-192.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(VERSION).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));

@@ -1,6 +1,7 @@
 /* Essential Words 1 — picture vocabulary (units 1–30) and irregular verbs
    Plain HTML/CSS/JS, hash routing: #/ (home), #/unit/N, #/unit/N/w/M, #/verbs, #/verbs/<group>,
-   #/phrases, #/phrases/N (everyday questions with short positive and negative answers) */
+   #/phrases, #/phrases/N (everyday questions with short positive and negative answers),
+   #/vocab, #/vocab/U, #/vocab/U/w/N (textbook vocabulary pages, units 3 and 6) */
 (() => {
   "use strict";
 
@@ -8,6 +9,9 @@
   const WORD_TOTAL = UNITS.reduce((n, u) => n + u.words.length, 0);
   const VERBS = window.VERBS || { stages: [], plan: [] };
   const PHRASES = window.PHRASES || [];
+  const VOCAB = window.VOCAB || [];
+  const VUNIT = Object.fromEntries(VOCAB.map((v) => [v.unit, v]));
+  const VOCAB_TOTAL = VOCAB.reduce((n, v) => n + v.sections.reduce((m, s) => m + s.items.length, 0), 0);
   const main = document.getElementById("main");
   const nav = document.getElementById("unitnav");
   const dlg = document.getElementById("practice");
@@ -200,6 +204,14 @@
           <span class="promo__go">Ko‘rish ${icon("right")}</span>
         </span>
       </a>` : ""}
+      ${VOCAB.length ? `<a class="promo promo--vocab" href="#/vocab">
+        <span class="promo__sample" lang="en" aria-hidden="true">My <mark>home</mark></span>
+        <span class="promo__body">
+          <span class="promo__title">Vocabulary</span>
+          <span class="promo__text">Darslikdagi ${VOCAB.map((v) => `${v.unit}-unit (${esc(v.title)})`).join(" va ")} lug‘ati: ${VOCAB_TOTAL} ta so‘z va ibora rasm, o‘zbekcha tarjima va talaffuz bilan, hamda so‘z yasalishi jadvali.</span>
+          <span class="promo__go">Ko‘rish ${icon("right")}</span>
+        </span>
+      </a>` : ""}
       <section class="toc" aria-labelledby="toc-title">
         <div class="toc__head">
           <h2 class="toc__title" id="toc-title">Unitlar</h2>
@@ -298,6 +310,57 @@
       t.setAttribute("aria-pressed", String(phide));
       t.innerHTML = `${icon(phide ? "eye" : "eyeOff")}<span>${phide ? "Javoblarni ko‘rsatish" : "Javoblarni yashirish"}</span>`;
     }
+  }
+
+  /* ---------- textbook vocabulary (units 3 and 6) ---------- */
+  const vocabId = (u) => `v${u}`;
+
+  function formationHTML(f) {
+    const cell = (words, i) => `<td data-label="${esc(f.head[i])}">${words.map(([en, uz, base]) =>
+      `<span class="wf__w"><span class="wf__en${base ? " is-base" : ""}" lang="en">${esc(en)}</span>${sayButton("say wf__say", "", en, `Tinglash: ${en}`)}<span class="wf__uz" lang="uz">${esc(uz)}</span></span>`).join("")}</td>`;
+    return `
+      <section class="vsec vsec--wf" aria-labelledby="wf-title">
+        <h2 class="vsec__title" id="wf-title"><span lang="en">Word formation</span> <small>So‘z yasalishi</small></h2>
+        <p class="vsec__note">Bir o‘zakdan turli so‘z turkumlari: ot, fe’l, sifat${f.head.length > 3 ? " va ravish" : ""}. Qalin yozilgani asosiy so‘z.</p>
+        <div class="wf-wrap">
+          <table class="wf">
+            <thead><tr>${f.head.map((h) => `<th scope="col" lang="en">${esc(h)}</th>`).join("")}</tr></thead>
+            <tbody>${f.rows.map((r) => `<tr>${r.map(cell).join("")}</tr>`).join("")}</tbody>
+          </table>
+        </div>
+      </section>`;
+  }
+
+  function vocabHTML(u) {
+    const v = VUNIT[u];
+    let k = 0;
+    const secs = v.sections.map((s) => `
+      <section class="vsec" aria-labelledby="vs-${u}-${s.id}">
+        <h2 class="vsec__title" id="vs-${u}-${s.id}"><span lang="en">${esc(s.en)}</span> <small>${esc(s.uz)}</small></h2>
+        <ol class="cards">${s.items.map((w) => `<li>${cardHTML(vocabId(u), w, { level: 3, priority: k++ < 4 ? "eager" : "lazy" })}</li>`).join("")}</ol>
+      </section>`).join("");
+    const count = v.sections.reduce((m, s) => m + s.items.length, 0);
+    const tabs = VOCAB.map((x) => `<a class="vtabs__a" href="#/vocab/${x.unit}"${x.unit === u ? ' aria-current="page"' : ""}><b>Unit ${x.unit}</b><span lang="en">${esc(x.title)}</span></a>`).join("");
+    const i = VOCAB.indexOf(v);
+    const prev = i > 0 ? `<a class="pager__prev" href="#/vocab/${VOCAB[i - 1].unit}">${icon("left")}Unit ${VOCAB[i - 1].unit}</a>` : `<a class="pager__prev" href="#/">${icon("left")}Bosh sahifa</a>`;
+    const next = i < VOCAB.length - 1 ? `<a class="pager__next" href="#/vocab/${VOCAB[i + 1].unit}">Unit ${VOCAB[i + 1].unit}${icon("right")}</a>` : `<a class="pager__next" href="#/phrases">Hayotiy so‘zlar${icon("right")}</a>`;
+    return `
+      <section class="unit vocab" aria-labelledby="vocab-title">
+        <header class="unit__head vocab__head">
+          <div>
+            <p class="vocab__kicker">Vocabulary · Unit ${u}</p>
+            <h1 class="unit__title vocab__title view-heading" id="vocab-title" tabindex="-1" lang="en">${esc(v.title)}</h1>
+            <p class="unit__meta">${esc(v.uz)} · ${count} ta so‘z va ibora</p>
+          </div>
+          <div class="unit__tools">
+            <button class="toggle" type="button" data-action="quiz" aria-pressed="${quiz}">${icon(quiz ? "eye" : "eyeOff")}<span>${quiz ? "Tarjimalarni ko‘rsatish" : "Tarjimalarni yashirish"}</span></button>
+          </div>
+        </header>
+        <nav class="vtabs" aria-label="Vocabulary unitlari">${tabs}</nav>
+        ${secs}
+        ${v.formation ? formationHTML(v.formation) : ""}
+        <nav class="pager" aria-label="Boshqa bo‘limlar">${prev}${next}</nav>
+      </section>`;
   }
 
   /* ---------- irregular verbs ---------- */
@@ -587,7 +650,8 @@
 
   /* ---------- search ---------- */
   const fold = (s) => s.toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/['‘’ʻʼ`´]/g, "");
-  const INDEX = UNITS.flatMap((u) => u.words.map((w) => ({ unit: u.unit, w, key: fold(`${w.en} ${w.uz}`) })));
+  const INDEX = UNITS.flatMap((u) => u.words.map((w) => ({ unit: u.unit, w, key: fold(`${w.en} ${w.uz}`) })))
+    .concat(VOCAB.flatMap((v) => v.sections.flatMap((s) => s.items.map((w) => ({ vunit: v.unit, w, key: fold(`${w.en} ${w.uz}`) })))));
 
   function runSearch(q) {
     const out = document.getElementById("results");
@@ -600,11 +664,11 @@
       out.innerHTML = `<ul class="results"><li class="results__empty">“${esc(q.trim())}” topilmadi. Boshqacha yozib ko‘ring.</li></ul>`;
       return;
     }
-    out.innerHTML = `<ul class="results">${hits.slice(0, 24).map(({ unit, w }) => `
-      <li><a href="#/unit/${unit}/w/${w.n}">
+    out.innerHTML = `<ul class="results">${hits.slice(0, 24).map(({ unit, vunit, w }) => `
+      <li><a href="${vunit ? `#/vocab/${vunit}/w/${w.n}` : `#/unit/${unit}/w/${w.n}`}">
         ${w.img ? `<img src="${esc(w.img.src)}" alt="" width="${w.img.w}" height="${w.img.h}" loading="lazy">` : '<span class="thumb-ph"></span>'}
         <span><span class="results__word">${esc(w.en)}</span><span class="results__uz">${esc(w.uz)}</span></span>
-        <span class="results__unit">${unit}-unit</span>
+        <span class="results__unit">${vunit ? `Vocab ${vunit}` : `${unit}-unit`}</span>
       </a></li>`).join("")}</ul>`;
   }
 
@@ -620,6 +684,11 @@
     if (ph && PHRASES.length) {
       const n = ph[1] ? Number(ph[1]) : null;
       return { view: "phrases", item: n && n >= 1 && n <= PHRASES.length ? n : null };
+    }
+    const vc = h.match(/^#\/vocab(?:\/(\d{1,2})(?:\/w\/(\d{1,3}))?)?\/?$/);
+    if (vc && VOCAB.length) {
+      const u = vc[1] && VUNIT[Number(vc[1])] ? Number(vc[1]) : VOCAB[0].unit;
+      return { view: "vocab", unit: u, word: vc[1] && vc[2] ? Number(vc[2]) : null };
     }
     const v = h.match(/^#\/verbs(?:\/([a-z0-9]+))?\/?$/);
     if (v && GROUPS.length) return { view: "verbs", group: v[1] && GROUP[v[1]] ? v[1] : null };
@@ -647,17 +716,18 @@
     const sameVerbs = route.view === "verbs" && lastView === "verbs" && main.querySelector(".verbs");
     if (!sameVerbs) {
       main.innerHTML = route.view === "unit" ? unitHTML(route.unit) : route.view === "verbs" ? verbsHTML()
-        : route.view === "phrases" ? phrasesHTML() : homeHTML();
+        : route.view === "phrases" ? phrasesHTML() : route.view === "vocab" ? vocabHTML(route.unit) : homeHTML();
     }
     lastView = route.view;
     document.title = route.view === "unit" ? `Unit ${route.unit} — Essential Words 1`
       : route.view === "verbs" ? "Noto‘g‘ri fe’llar — Essential Words 1"
       : route.view === "phrases" ? "Hayotda ishlatiladigan so‘zlar — Essential Words 1"
+      : route.view === "vocab" ? `Vocabulary: Unit ${route.unit} — Essential Words 1`
       : "Essential Words 1 — rasmli lug‘at";
     markNav(route);
-    if (route.view === "unit") applyQuiz();
-    if (route.view === "unit" && route.word) {
-      const card = document.getElementById(`w-${route.unit}-${route.word}`);
+    if (route.view === "unit" || route.view === "vocab") applyQuiz();
+    if ((route.view === "unit" || route.view === "vocab") && route.word) {
+      const card = document.getElementById(`w-${route.view === "vocab" ? vocabId(route.unit) : route.unit}-${route.word}`);
       card?.classList.add("is-target");
       card?.scrollIntoView({ block: "center" });
     } else if (route.view === "phrases" && route.item) {
@@ -675,8 +745,8 @@
   }
 
   function focusAfter(route) {
-    const target = route.view === "unit" && route.word
-      ? document.querySelector(`#w-${route.unit}-${route.word} .card__word`)
+    const target = (route.view === "unit" || route.view === "vocab") && route.word
+      ? document.querySelector(`#w-${route.view === "vocab" ? vocabId(route.unit) : route.unit}-${route.word} .card__word`)
       : route.view === "verbs" && route.group
         ? document.getElementById(`g-${route.group}-title`)
         : route.view === "phrases" && route.item

@@ -659,3 +659,118 @@ All pictures come from Wikimedia Commons and are used under the licence shown fo
 | 48 | Do you want to go out? | [Walking the dog 7th Brigade Park Chermside P1290437.jpg](https://commons.wikimedia.org/wiki/File:Walking_the_dog_7th_Brigade_Park_Chermside_P1290437.jpg) | John Robert McPherson | CC BY-SA 4.0 |
 | 49 | What's wrong? | [Headache touching forehead.jpg](https://commons.wikimedia.org/wiki/File:Headache_touching_forehead.jpg) | Jose Navarro | CC BY 2.0 |
 | 50 | Did anybody come? | [Doorbell misplaced (2574417351).jpg](https://commons.wikimedia.org/wiki/File:Doorbell_misplaced_(2574417351).jpg) | Neosnaps | CC BY 2.0 |
+
+## Vocabulary (#/vocab)
+
+| Unit | Word | File | Author | Licence |
+| --- | --- | --- | --- | --- |
+| V3 | address | [2026-09-17 Old house number sign at 15 Kojori Street, Tbilisi.jpg](https://commons.wikimedia.org/wiki/File:2026-09-17_Old_house_number_sign_at_15_Kojori_Street,_Tbilisi.jpg) | FingerWiki | CC0 |
+| V3 | carpet | [Nice living Room with homemade carpet.jpg](https://commons.wikimedia.org/wiki/File:Nice_living_Room_with_homemade_carpet.jpg) | Kinna2 | CC BY-SA 4.0 |
+| V3 | ceiling | [Ceiling of a room at Borujerdi House, Kashan, Iran.jpg](https://commons.wikimedia.org/wiki/File:Ceiling_of_a_room_at_Borujerdi_House,_Kashan,_Iran.jpg) | Amir Pashaei | CC BY-SA 4.0 |
+| V3 | curtains | [Curtains Steamed Windows.jpg](https://commons.wikimedia.org/wiki/File:Curtains_Steamed_Windows.jpg) | Unknown authorUnknown author | CC0 |
+| V3 | flat | [Modern living room with stylish furniture and a view of the outdoors in a cozy apartment setting.jpg](https://commons.wikimedia.org/wiki/File:Modern_living_room_with_stylish_furniture_and_a_view_of_the_outdoors_in_a_cozy_apartment_setting.jpg) | Shixart1985 | CC BY 2.0 |
+| V3 | armchair | [Armchair MET DT283449.jpg](https://commons.wikimedia.org/wiki/File:Armchair_MET_DT283449.jpg) | Louis Comfort Tiffany / Tiffany Studios | CC0 |
+| V3 | chair | [Thonet Chair No. 14.JPG](https://commons.wikimedia.org/wiki/File:Thonet_Chair_No._14.JPG) | Henry Townsend | FAL |
+| V3 | bed | [Cozy bedroom with a large bed and simple decor in a modern home.jpg](https://commons.wikimedia.org/wiki/File:Cozy_bedroom_with_a_large_bed_and_simple_decor_in_a_modern_home.jpg) | Shixart1985 | CC BY 2.0 |
+| V3 | bookcase | [Bookshelf Prunksaal OeNB Vienna AT matl00786ch.jpg](https://commons.wikimedia.org/wiki/File:Bookshelf_Prunksaal_OeNB_Vienna_AT_matl00786ch.jpg) | Matl | CC BY-SA 3.0 |
+| V3 | cupboard | [Cupboard in the Kitchen - geograph.org.uk - 4379676.jpg](https://commons.wikimedia.org/wiki/File:Cupboard_in_the_Kitchen_-_geograph.org.uk_-_4379676.jpg) | Bill Nicholls | CC BY-SA 2.0 |
+| V3 | sofa | [Sofa MET DP171097.jpg](https://commons.wikimedia.org/wiki/File:Sofa_MET_DP171097.jpg) | Duncan Phyfe | CC0 |
+| V3 | table | [Markedshallen (Dining table).jpg](https://commons.wikimedia.org/wiki/File:Markedshallen_(Dining_table).jpg) | RhinoMind | CC BY-SA 4.0 |
+| V3 | wardrobe | [Wardrobe MET DP235302.jpg](https://commons.wikimedia.org/wiki/File:Wardrobe_MET_DP235302.jpg) | Herter Brothers | CC0 |
+| V3 | garden | [A flower bed and lawn Gibberd Garden Essex England.JPG](https://commons.wikimedia.org/wiki/File:A_flower_bed_and_lawn_Gibberd_Garden_Essex_England.JPG) | Acabashi | CC BY-SA 4.0 |
+| V3 | ground / first / second floor | [Pink apartment building facade, Rio de Janeiro.jpg](https://commons.wikimedia.org/wiki/File:Pink_apartment_building_facade,_Rio_de_Janeiro.jpg) | Wilfredo Rodríguez (Wilfredor) | CC0 |
+| V3 | housework | [Şahinbey Milli Mücadele Müzesi in 2024 Household chores 0469.jpg](https://commons.wikimedia.org/wiki/File:%C5%9Eahinbey_Milli_M%C3%BCcadele_M%C3%BCzesi_in_2024_Household_chores_0469.jpg) | Dosseman | CC BY-SA 4.0 |
+| V3 | key | [Thoreau lock and key.jpg](https://commons.wikimedia.org/wiki/File:Thoreau_lock_and_key.jpg) | Station1 | CC BY-SA 4.0 |
+| V3 | bathroom | [Bathroom, Interior of apartment in Brisbane, 2025, 08.jpg](https://commons.wikimedia.org/wiki/File:Bathroom,_Interior_of_apartment_in_Brisbane,_2025,_08.jpg) | Chris Olszewski | CC BY-SA 4.0 |
+| V3 | bedroom | [Bedroom, Interior of apartment in Brisbane, 2025, 02.jpg](https://commons.wikimedia.org/wiki/File:Bedroom,_Interior_of_apartment_in_Brisbane,_2025,_02.jpg) | Chris Olszewski | CC BY-SA 4.0 |
+| V3 | kitchen | [Modern kitchen gnangarra.JPG](https://commons.wikimedia.org/wiki/File:Modern_kitchen_gnangarra.JPG) | User:Gnangarra | CC BY 2.5 au |
+| V3 | living room | [Luxury Living Room Interior Design in Kolkata by Estate Lookup Interiors.png](https://commons.wikimedia.org/wiki/File:Luxury_Living_Room_Interior_Design_in_Kolkata_by_Estate_Lookup_Interiors.png) | Estate Lookup Interiors | CC0 |
+| V3 | wall | [Brick wall close-up view.jpg](https://commons.wikimedia.org/wiki/File:Brick_wall_close-up_view.jpg) | Pawel Wozniak | CC BY-SA 3.0 |
+| V3 | brush (your teeth) | [Man brushing teeth.jpg](https://commons.wikimedia.org/wiki/File:Man_brushing_teeth.jpg) | Bill Branson (Photographer) | Public domain |
+| V3 | clean | [Woman cleaning bay 28 at the Nils Ericson bus terminal, Gothenburg.jpg](https://commons.wikimedia.org/wiki/File:Woman_cleaning_bay_28_at_the_Nils_Ericson_bus_terminal,_Gothenburg.jpg) | W.carter | CC BY-SA 4.0 |
+| V3 | dust | [Feather duster broom.jpg](https://commons.wikimedia.org/wiki/File:Feather_duster_broom.jpg) | Bonolo Nikita Rankaga | CC0 |
+| V3 | feed (your pet) | [Feeding a cat 002.jpg](https://commons.wikimedia.org/wiki/File:Feeding_a_cat_002.jpg) | yoppy | CC BY 2.0 |
+| V3 | get up | [Old fashioned clock on wooden table.jpg](https://commons.wikimedia.org/wiki/File:Old_fashioned_clock_on_wooden_table.jpg) | Nenad Stojkovic | CC BY 2.0 |
+| V3 | put away | [Charlecote Park kitchen cupboard Warwickshire England 01.jpg](https://commons.wikimedia.org/wiki/File:Charlecote_Park_kitchen_cupboard_Warwickshire_England_01.jpg) | Acabashi | CC BY-SA 4.0 |
+| V3 | share | [DSC 7089 Three friends laugh and toast over drinks during a lively evening dinner at a cozy plant-filled restaurant.jpg](https://commons.wikimedia.org/wiki/File:DSC_7089_Three_friends_laugh_and_toast_over_drinks_during_a_lively_evening_dinner_at_a_cozy_plant-filled_restaurant.jpg) | PattayaPatrol | CC BY-SA 4.0 |
+| V3 | tidy | [Tidy bedroom - Greenbank May 1984.jpg](https://commons.wikimedia.org/wiki/File:Tidy_bedroom_-_Greenbank_May_1984.jpg) | alljengi | CC BY-SA 2.0 |
+| V3 | wash | [Pupil washes hands during COVID-19 pandemic in Ghana.jpg](https://commons.wikimedia.org/wiki/File:Pupil_washes_hands_during_COVID-19_pandemic_in_Ghana.jpg) | Amuzujoe | CC BY-SA 4.0 |
+| V3 | water | [Watering small tomato plants in a greenhouse.jpg](https://commons.wikimedia.org/wiki/File:Watering_small_tomato_plants_in_a_greenhouse.jpg) | Shixart1985 | CC BY 2.0 |
+| V3 | clean | [This modern kitchen showcases sleek white cabinetry and a clean design.jpg](https://commons.wikimedia.org/wiki/File:This_modern_kitchen_showcases_sleek_white_cabinetry_and_a_clean_design.jpg) | Shixart1985 | CC BY 2.0 |
+| V3 | comfortable | [A boy lies on a comfortable sofa, focused on playing with a smartphone.jpg](https://commons.wikimedia.org/wiki/File:A_boy_lies_on_a_comfortable_sofa,_focused_on_playing_with_a_smartphone.jpg) | Shixart1985 | CC BY 2.0 |
+| V3 | hard-working | [Farmer Working in Field at Dawn Meherpur 3.jpg](https://commons.wikimedia.org/wiki/File:Farmer_Working_in_Field_at_Dawn_Meherpur_3.jpg) | Ashikul Islam Anik | CC BY-SA 4.0 |
+| V3 | lazy | [Lazy cat in Rhodes City.jpg](https://commons.wikimedia.org/wiki/File:Lazy_cat_in_Rhodes_City.jpg) | Dudva | CC BY-SA 4.0 |
+| V3 | messy | [Messy office (room).jpg](https://commons.wikimedia.org/wiki/File:Messy_office_(room).jpg) | OboeBlanket | CC0 |
+| V3 | daily | [Land on the Moon 7 21 1969-repair.jpg](https://commons.wikimedia.org/wiki/File:Land_on_the_Moon_7_21_1969-repair.jpg) | Jack Weir (1928-2005) | Public domain |
+| V3 | downstairs | [Downstairs (32371723026).jpg](https://commons.wikimedia.org/wiki/File:Downstairs_(32371723026).jpg) | Edgar Jiménez from Porto, Portugal | CC BY-SA 2.0 |
+| V3 | upstairs | [Woodbridge House upstairs staircase 2019-04-28.jpg](https://commons.wikimedia.org/wiki/File:Woodbridge_House_upstairs_staircase_2019-04-28.jpg) | Sam Wilson  (taken with LG G6) | CC BY-SA 4.0 |
+| V3 | do the cooking | [Namche Bazaar, Cooking in the kitchen, Nepal.jpg](https://commons.wikimedia.org/wiki/File:Namche_Bazaar,_Cooking_in_the_kitchen,_Nepal.jpg) | Vyacheslav Argenberg | CC BY 4.0 |
+| V3 | do the ironing | [Ironing (cropped).jpg](https://commons.wikimedia.org/wiki/File:Ironing_(cropped).jpg) | Palmer, Alfred T., photographer. | Public domain |
+| V3 | do the shopping | [Mini grocery toy pushcart.jpg](https://commons.wikimedia.org/wiki/File:Mini_grocery_toy_pushcart.jpg) | Me (Elsa Versailles) | Public domain |
+| V3 | do the vacuuming | [Person using a Henry Xtra vacuum cleaner to clean a bedroom (2316460560).jpg](https://commons.wikimedia.org/wiki/File:Person_using_a_Henry_Xtra_vacuum_cleaner_to_clean_a_bedroom_(2316460560).jpg) | Emilia Murray from Edinburgh, Scotland | CC BY-SA 2.0 |
+| V3 | do the washing | [New Magtag washing machine June 26, 2009.jpg](https://commons.wikimedia.org/wiki/File:New_Magtag_washing_machine_June_26,_2009.jpg) | Birdies100 | CC BY-SA 2.0 |
+| V3 | do the washing-up | [Our Father's House Soup Kitchen dishwashing-vertical.jpg](https://commons.wikimedia.org/wiki/File:Our_Father%27s_House_Soup_Kitchen_dishwashing-vertical.jpg) | NancyHeise  talk | Public domain |
+| V3 | get dressed | [Man getting dressed.jpg](https://commons.wikimedia.org/wiki/File:Man_getting_dressed.jpg) | Bobby | CC BY 2.0 |
+| V3 | get ready (for school) | [A Kentucky soldier helps a local Afghan child put on his new backpack in southern Afghanistan 120407-A-UH571-003.jpg](https://commons.wikimedia.org/wiki/File:A_Kentucky_soldier_helps_a_local_Afghan_child_put_on_his_new_backpack_in_southern_Afghanistan_120407-A-UH571-003.jpg) | Sgt. Paul Evans | Public domain |
+| V3 | go home | [Immigrant Family Walking Near Pcb Factory (72863867).jpeg](https://commons.wikimedia.org/wiki/File:Immigrant_Family_Walking_Near_Pcb_Factory_(72863867).jpeg) | Giovanni Cioli | CC BY 3.0 |
+| V3 | go to bed | [Young blonde white girl sleeping on the side.jpg](https://commons.wikimedia.org/wiki/File:Young_blonde_white_girl_sleeping_on_the_side.jpg) | Alexandre Bernier Marceau | CC BY-SA 4.0 |
+| V3 | help someone with | [Homework 04.jpg](https://commons.wikimedia.org/wiki/File:Homework_04.jpg) | Kwameghana(Bright Kwame Ayisi) | CC0 |
+| V3 | make your bed | [Caption- August, 1961. Maple Lawn Homes. Nursing supervisor Mrs. John Hartzler teaches Florence Crane the art of bed making. Florence is participating in the program for handicap girls being conducted (7088928947).jpg](https://commons.wikimedia.org/wiki/File:Caption-_August,_1961._Maple_Lawn_Homes._Nursing_supervisor_Mrs._John_Hartzler_teaches_Florence_Crane_the_art_of_bed_making._Florence_is_participating_in_the_program_for_handicap_girls_being_conducted_(7088928947).jpg) | Mennonite Church USA Archives | No restrictions |
+| V3 | make a mess | [Messy Suitcase Packing for a Holiday.jpg](https://commons.wikimedia.org/wiki/File:Messy_Suitcase_Packing_for_a_Holiday.jpg) | Familydestinationsguide.com Images | CC BY 2.0 |
+| V3 | make a snack | [Vegetable Sandwich making 2.jpg](https://commons.wikimedia.org/wiki/File:Vegetable_Sandwich_making_2.jpg) | Gannu03 | CC BY-SA 4.0 |
+| V3 | tell someone to do something | [Jan talking to a student (7217926394).jpg](https://commons.wikimedia.org/wiki/File:Jan_talking_to_a_student_(7217926394).jpg) | U.S. Fish and Wildlife Service Southeast Region | Public domain |
+| V6 | birthday party | [Children with brown bear cake (1986).jpg](https://commons.wikimedia.org/wiki/File:Children_with_brown_bear_cake_(1986).jpg) | Whiteghost.ink | CC BY-SA 4.0 |
+| V6 | fancy-dress party | [Mardi Gras Costume Party in Queensland Australia.jpg](https://commons.wikimedia.org/wiki/File:Mardi_Gras_Costume_Party_in_Queensland_Australia.jpg) | Anthony Grima | CC BY-SA 3.0 |
+| V6 | pyjama party | [Pajama party (6887708226).jpg](https://commons.wikimedia.org/wiki/File:Pajama_party_(6887708226).jpg) | istolethetv | CC BY 2.0 |
+| V6 | surprise party | [Andrew Scheer - 2019 (46926490495).jpg](https://commons.wikimedia.org/wiki/File:Andrew_Scheer_-_2019_(46926490495).jpg) | Andrew Scheer | CC0 |
+| V6 | board game | [Container the board game.webp](https://commons.wikimedia.org/wiki/File:Container_the_board_game.webp) | Gary James (@garyjames) | CC BY 3.0 |
+| V6 | computer game | [Playing-video-game-on-laptop-coding.jpg](https://commons.wikimedia.org/wiki/File:Playing-video-game-on-laptop-coding.jpg) | TechEquity | CC BY-SA 4.0 |
+| V6 | video game | [Microsoft-Xbox-One-Console-Set-wKinect.jpg](https://commons.wikimedia.org/wiki/File:Microsoft-Xbox-One-Console-Set-wKinect.jpg) | Evan-Amos | Public domain |
+| V6 | camera | [Chinon CP 9 AF BW 1.JPG](https://commons.wikimedia.org/wiki/File:Chinon_CP_9_AF_BW_1.JPG) | Berthold Werner | Public domain |
+| V6 | cartoon | [Animated Cartoon by Sanjaya Gunarathna.jpg](https://commons.wikimedia.org/wiki/File:Animated_Cartoon_by_Sanjaya_Gunarathna.jpg) | Sanjaya Gunarathna | CC0 |
+| V6 | cinema | [Mayan Theater (Denver), Main Screen, 2025.jpg](https://commons.wikimedia.org/wiki/File:Mayan_Theater_(Denver),_Main_Screen,_2025.jpg) | Chevsapher | CC0 |
+| V6 | disco | [Disco TGI Bar by John Vance.jpg](https://commons.wikimedia.org/wiki/File:Disco_TGI_Bar_by_John_Vance.jpg) | John Vance | CC BY-SA 2.0 |
+| V6 | film | [Super-8-mm-film-on-a-spool-02.jpg](https://commons.wikimedia.org/wiki/File:Super-8-mm-film-on-a-spool-02.jpg) | CEphoto, Uwe Aranas | CC BY-SA 3.0 |
+| V6 | folk music | [Traditional String Musician.png](https://commons.wikimedia.org/wiki/File:Traditional_String_Musician.png) | AIDEPCUL | CC BY 4.0 |
+| V6 | pop music | [British singer and songwriter Dua Lipa at the SWR3 New Pop Festival 2016.jpg](https://commons.wikimedia.org/wiki/File:British_singer_and_songwriter_Dua_Lipa_at_the_SWR3_New_Pop_Festival_2016.jpg) | Harald Krichel | CC BY-SA 4.0 |
+| V6 | rap music | [Rap allstars (3).jpg](https://commons.wikimedia.org/wiki/File:Rap_allstars_(3).jpg) | Elekes Andor | CC BY-SA 4.0 |
+| V6 | rock music | [Street concert of Inner Vitriol rock band in Trieste 01.jpg](https://commons.wikimedia.org/wiki/File:Street_concert_of_Inner_Vitriol_rock_band_in_Trieste_01.jpg) | Андрей Романенко | CC BY-SA 4.0 |
+| V6 | free time | [Relaxing in the hammock by the sea near Almedalen.jpg](https://commons.wikimedia.org/wiki/File:Relaxing_in_the_hammock_by_the_sea_near_Almedalen.jpg) | Joakim Berndes | CC BY-SA 4.0 |
+| V6 | hobby | [Jongen bezig met een postzegelverzameling, Bestanddeelnr 252-8770.jpg](https://commons.wikimedia.org/wiki/File:Jongen_bezig_met_een_postzegelverzameling,_Bestanddeelnr_252-8770.jpg) | Willem van de Poll | CC0 |
+| V6 | drums | [A drum kit made by Mapex Drums - Cacon Photos- Copyleft - Creative Commons 11.jpg](https://commons.wikimedia.org/wiki/File:A_drum_kit_made_by_Mapex_Drums_-_Cacon_Photos-_Copyleft_-_Creative_Commons_11.jpg) | Mostafameraji | CC BY 4.0 |
+| V6 | guitar | [00 Walden Acoustic Guitar D310e 01.jpg](https://commons.wikimedia.org/wiki/File:00_Walden_Acoustic_Guitar_D310e_01.jpg) | Elmschrat | CC BY-SA 4.0 |
+| V6 | piano | [Steinway & Sons upright piano, model K-52 (mahogany finish), manufactured at Steinway's factory in New York City.jpg](https://commons.wikimedia.org/wiki/File:Steinway_%26_Sons_upright_piano,_model_K-52_(mahogany_finish),_manufactured_at_Steinway%27s_factory_in_New_York_City.jpg) | Steinway & Sons, 1 Steinway Place, Long Island City, New York 11105, The United States, www.steinway.com.Steinway & Sons, 10 Rondenbarg, Hamburg D-22525, Germany, eu.steinway.com. | CC BY-SA 3.0 |
+| V6 | trumpet | [Yamaha Trumpet YTR-8335LA crop.jpg](https://commons.wikimedia.org/wiki/File:Yamaha_Trumpet_YTR-8335LA_crop.jpg) | Yamaha Corporation | CC BY-SA 4.0 |
+| V6 | violin | [Ginger Smock's violin, at the Smithsonian.jpg](https://commons.wikimedia.org/wiki/File:Ginger_Smock%27s_violin,_at_the_Smithsonian.jpg) | unknown, released with CC0 license by Smithsonian | CC0 |
+| V6 | picture | [Oeuvre pour salon by Basile Morin, 2003 - framed abstract acrylic painting with blue rectangles on a wall.jpg](https://commons.wikimedia.org/wiki/File:Oeuvre_pour_salon_by_Basile_Morin,_2003_-_framed_abstract_acrylic_painting_with_blue_rectangles_on_a_wall.jpg) | Basile Morin | CC BY-SA 4.0 |
+| V6 | song | [Rocknroll singer amk.jpg](https://commons.wikimedia.org/wiki/File:Rocknroll_singer_amk.jpg) | user:AngMoKio | CC BY-SA 2.5 |
+| V6 | theatre | [Don Quijote in Teatro Teresa Carreño.jpg](https://commons.wikimedia.org/wiki/File:Don_Quijote_in_Teatro_Teresa_Carre%C3%B1o.jpg) | Theatrical Artwork by Laura Fiorucci. Picture by  Wilfredo Rodríguez (Wilfredor) | CC0 |
+| V6 | TV programme | [1990s Television Set.jpg](https://commons.wikimedia.org/wiki/File:1990s_Television_Set.jpg) | ProtoKiwi | CC BY 4.0 |
+| V6 | draw | [Autistic Child Drawing 3 Friends.jpg](https://commons.wikimedia.org/wiki/File:Autistic_Child_Drawing_3_Friends.jpg) | MissLunaRose12 | CC BY-SA 4.0 |
+| V6 | enjoy | [US Navy 080923-N-9758L-264 Sailors, friends and family members enjoy a steel beach picnic.jpg](https://commons.wikimedia.org/wiki/File:US_Navy_080923-N-9758L-264_Sailors,_friends_and_family_members_enjoy_a_steel_beach_picnic.jpg) | U.S. Navy photo by Mass Communication Specialist 2nd Class Michael A. Lantron | Public domain |
+| V6 | go out | [DFC 2586 Evening stroll past lit storefronts and outdoor seating - families and friends gather outside a Dairy Queen and nearby shops under strings of hanging lanterns.jpg](https://commons.wikimedia.org/wiki/File:DFC_2586_Evening_stroll_past_lit_storefronts_and_outdoor_seating_-_families_and_friends_gather_outside_a_Dairy_Queen_and_nearby_shops_under_strings_of_hanging_lanterns.jpg) | PattayaPatrol | CC BY-SA 4.0 |
+| V6 | laugh | [Laughing boy at golden hour.jpg](https://commons.wikimedia.org/wiki/File:Laughing_boy_at_golden_hour.jpg) | Basile Morin | CC BY-SA 4.0 |
+| V6 | paint | [Chris OMoore painting at easel 2023.jpg](https://commons.wikimedia.org/wiki/File:Chris_OMoore_painting_at_easel_2023.jpg) | Comoore | CC BY 4.0 |
+| V6 | relax | [Daniel Hernández - Leisure Moments.jpg](https://commons.wikimedia.org/wiki/File:Daniel_Hern%C3%A1ndez_-_Leisure_Moments.jpg) | Daniel Hernández Morillo | Public domain |
+| V6 | spend | [Antique cash register in a cafe, Darjeeling.jpg](https://commons.wikimedia.org/wiki/File:Antique_cash_register_in_a_cafe,_Darjeeling.jpg) | Subhrajyoti07 | CC BY-SA 4.0 |
+| V6 | sing | [Patti Smith performing in Finland, 2007.jpg](https://commons.wikimedia.org/wiki/File:Patti_Smith_performing_in_Finland,_2007.jpg) | Beni Köhler from Finland (en:User:Skit ineb) | CC BY-SA 3.0 |
+| V6 | stay in | [Woman reading at home on with her dog.jpg](https://commons.wikimedia.org/wiki/File:Woman_reading_at_home_on_with_her_dog.jpg) | Shixart1985 | CC BY 2.0 |
+| V6 | watch (TV) | [Family watching television 1958 cropped2.jpg](https://commons.wikimedia.org/wiki/File:Family_watching_television_1958_cropped2.jpg) | Evert F. Baumgardner - National Archives and Records Administration. | CC0 |
+| V6 | amazing | [Amazing landscape on the way to Tilicho Lake.jpg](https://commons.wikimedia.org/wiki/File:Amazing_landscape_on_the_way_to_Tilicho_Lake.jpg) | Aditya Pal | CC BY-SA 4.0 |
+| V6 | boring | [Redgirl.jpg](https://commons.wikimedia.org/wiki/File:Redgirl.jpg) | r.nial.bradshaw | CC BY 2.0 |
+| V6 | difficult | [Rubik's cubing.jpg](https://commons.wikimedia.org/wiki/File:Rubik%27s_cubing.jpg) | Radhika41 | CC BY-SA 4.0 |
+| V6 | exciting | [Roller Coaster Ride.jpg](https://commons.wikimedia.org/wiki/File:Roller_Coaster_Ride.jpg) | Vsatinet | CC BY-SA 4.0 |
+| V6 | favourite | [Child with a teddy bear.jpg](https://commons.wikimedia.org/wiki/File:Child_with_a_teddy_bear.jpg) | Brendaknight836 | CC BY-SA 4.0 |
+| V6 | funny | [35. Ulica - Agro the Clown - ImproLocura - 20220710 1529 8270.jpg](https://commons.wikimedia.org/wiki/File:35._Ulica_-_Agro_the_Clown_-_ImproLocura_-_20220710_1529_8270.jpg) | Jakub Hałun | CC BY-SA 4.0 |
+| V6 | lovely | [Lovely lilac flowers.jpg](https://commons.wikimedia.org/wiki/File:Lovely_lilac_flowers.jpg) | Sneha G Gupta | CC BY-SA 4.0 |
+| V6 | really | ["Hidden Cat Surprised" (26346585262).jpg](https://commons.wikimedia.org/wiki/File:%22Hidden_Cat_Surprised%22_(26346585262).jpg) | Lihoman... | CC BY 2.0 |
+| V6 | be good at something / doing something | [Hou Yifan (29762728494) (cropped).jpg](https://commons.wikimedia.org/wiki/File:Hou_Yifan_(29762728494)_(cropped).jpg) | Andreas Kontokanis from Piraeus, Greece | CC BY-SA 2.0 |
+| V6 | feel bored | [Boredom man.jpg](https://commons.wikimedia.org/wiki/File:Boredom_man.jpg) | attribution not required | CC0 |
+| V6 | go to the cinema / theatre | [KOCIS Korea President Park Culture Day Movie 08 (12312586666).jpg](https://commons.wikimedia.org/wiki/File:KOCIS_Korea_President_Park_Culture_Day_Movie_08_(12312586666).jpg) | Korea.net / Korean Culture and Information Service (Jeon Han) | CC BY-SA 2.0 |
+| V6 | have fun | [Children having fun while fetching water.jpg](https://commons.wikimedia.org/wiki/File:Children_having_fun_while_fetching_water.jpg) | Asunta sura | CC BY-SA 4.0 |
+| V6 | have time to do something | [Pendulum clock by Jacob Kock, antique furniture photography, IMG 0931 edit.jpg](https://commons.wikimedia.org/wiki/File:Pendulum_clock_by_Jacob_Kock,_antique_furniture_photography,_IMG_0931_edit.jpg) | Christoph Braun | CC0 |
+| V6 | have / throw a party | [Popovka, Crimea, Kazantip Festival, Celebration 2.jpg](https://commons.wikimedia.org/wiki/File:Popovka,_Crimea,_Kazantip_Festival,_Celebration_2.jpg) | Vyacheslav Argenberg | CC BY 4.0 |
+| V6 | listen to music | [Beautiful girl listening to music with headphones.jpg](https://commons.wikimedia.org/wiki/File:Beautiful_girl_listening_to_music_with_headphones.jpg) | Lars Frantzen | CC BY-SA 4.0 |
+| V6 | play / have a game (of) | [The Chess Game (Sofonisba Anguissola) 1555 (4096x3236px).jpg](https://commons.wikimedia.org/wiki/File:The_Chess_Game_(Sofonisba_Anguissola)_1555_(4096x3236px).jpg) | Sofonisba Anguissola | Public domain |
+| V6 | read a book | [Eva Dora Cowdery Young Girl Reading a Book.jpg](https://commons.wikimedia.org/wiki/File:Eva_Dora_Cowdery_Young_Girl_Reading_a_Book.jpg) | Eva Dora Cowdery (American, 1858 - 1945) | Public domain |
+| V6 | take a picture / photo | [Photographer taking picture of a bird.jpg](https://commons.wikimedia.org/wiki/File:Photographer_taking_picture_of_a_bird.jpg) | Anish Sheela | CC BY 4.0 |
