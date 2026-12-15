@@ -774,3 +774,59 @@ All pictures come from Wikimedia Commons and are used under the licence shown fo
 | V6 | play / have a game (of) | [The Chess Game (Sofonisba Anguissola) 1555 (4096x3236px).jpg](https://commons.wikimedia.org/wiki/File:The_Chess_Game_(Sofonisba_Anguissola)_1555_(4096x3236px).jpg) | Sofonisba Anguissola | Public domain |
 | V6 | read a book | [Eva Dora Cowdery Young Girl Reading a Book.jpg](https://commons.wikimedia.org/wiki/File:Eva_Dora_Cowdery_Young_Girl_Reading_a_Book.jpg) | Eva Dora Cowdery (American, 1858 - 1945) | Public domain |
 | V6 | take a picture / photo | [Photographer taking picture of a bird.jpg](https://commons.wikimedia.org/wiki/File:Photographer_taking_picture_of_a_bird.jpg) | Anish Sheela | CC BY 4.0 |
+| V9 | blackboard / whiteboard | [Blackboard and Panasonic TV sets in a classroom.jpg](https://commons.wikimedia.org/wiki/File:Blackboard_and_Panasonic_TV_sets_in_a_classroom.jpg) | Dquai | CC BY-SA 4.0 |
+| V9 | classroom | [20230709 English classroom in school.jpg](https://commons.wikimedia.org/wiki/File:20230709_English_classroom_in_school.jpg) | Orgio89 | CC0 |
+| V9 | classmate | [Pupils in school uniform.jpg](https://commons.wikimedia.org/wiki/File:Pupils_in_school_uniform.jpg) | Kwameghana(Bright Kwame Ayisi) | CC0 |
+| V9 | Chess / Dancing / Drama / Language / Maths / Science Club | [ChessClub.jpg](https://commons.wikimedia.org/wiki/File:ChessClub.jpg) | AskJoanne from (probably USA) | CC BY-SA 2.0 |
+| V9 | homework | [Child engaged in homework with glass of water on table.jpg](https://commons.wikimedia.org/wiki/File:Child_engaged_in_homework_with_glass_of_water_on_table.jpg) | Shixart1985 | CC BY 2.0 |
+| V9 | lesson | ["Гагаринский" урок.jpg](https://commons.wikimedia.org/wiki/File:%22%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%22_%D1%83%D1%80%D0%BE%D0%BA.jpg) | Андрей Штанько | CC BY 4.0 |
+| V9 | pupil | [Pupils in school uniform 03.jpg](https://commons.wikimedia.org/wiki/File:Pupils_in_school_uniform_03.jpg) | Kwameghana(Bright Kwame Ayisi) | CC0 |
+| V9 | bag | [Quechua backpack - A.jpg](https://commons.wikimedia.org/wiki/File:Quechua_backpack_-_A.jpg) | Fructibus | CC0 |
+| V9 | notebook | [Notebooks-rainbow.jpg](https://commons.wikimedia.org/wiki/File:Notebooks-rainbow.jpg) | utroja0 | CC0 |
+| V9 | pencil case | [School pencil cases.jpg](https://commons.wikimedia.org/wiki/File:School_pencil_cases.jpg) | ABX | CC BY-SA 4.0 |
+| V9 | pencil sharpener | [Red pencil sharpener.jpg](https://commons.wikimedia.org/wiki/File:Red_pencil_sharpener.jpg) | Kaldari | Public domain |
+| V9 | rubber | [Ain Eraser.jpg](https://commons.wikimedia.org/wiki/File:Ain_Eraser.jpg) | Tomidaooooooo | CC0 |
+| V9 | ruler | [Measuring ruler-N 1538-IMG 4492-gradient.jpg](https://commons.wikimedia.org/wiki/File:Measuring_ruler-N_1538-IMG_4492-gradient.jpg) | Rama | CC BY-SA 3.0 fr |
+| V9 | Art | [Primary school art class, n.d., by Sam Hood (6094300269).jpg](https://commons.wikimedia.org/wiki/File:Primary_school_art_class,_n.d.,_by_Sam_Hood_(6094300269).jpg) | Sam Hood | Public domain |
+| V9 | Geography | [Globe with yellow background 1.jpg](https://commons.wikimedia.org/wiki/File:Globe_with_yellow_background_1.jpg) | Wendy Cope | CC BY 2.0 |
+| V9 | Handicraft | [Bamboo Handicraft 2.jpg](https://commons.wikimedia.org/wiki/File:Bamboo_Handicraft_2.jpg) | পাপৰি বৰা | CC BY-SA 4.0 |
+| V9 | History | [Museumspädagogik im Sudetendeutschen Museum.jpg](https://commons.wikimedia.org/wiki/File:Museumsp%C3%A4dagogik_im_Sudetendeutschen_Museum.jpg) | JesenikHotzenplotz | CC BY-SA 4.0 |
+| V9 | IT | [Aplicación de REA.JPG](https://commons.wikimedia.org/wiki/File:Aplicaci%C3%B3n_de_REA.JPG) | Yenni Estrada | CC0 |
+| V9 | Literature | [Books on the shelf at Suubi Community Library, Kinoni, Lwengo.jpg](https://commons.wikimedia.org/wiki/File:Books_on_the_shelf_at_Suubi_Community_Library,_Kinoni,_Lwengo.jpg) | Catherine Amia | CC BY-SA 4.0 |
+| V9 | Maths | [Education, school, classroom, blackboard, teacher Fortepan 3612.jpg](https://commons.wikimedia.org/wiki/File:Education,_school,_classroom,_blackboard,_teacher_Fortepan_3612.jpg) | FOTO:Fortepan — ID 3612: Adományozó/Donor: Unknown. | Public domain |
+| V9 | Music | [Logan Campbell Kindergarten, music lesson (1965).jpg](https://commons.wikimedia.org/wiki/File:Logan_Campbell_Kindergarten,_music_lesson_(1965).jpg) | Mr. Reithmaier | CC BY 2.0 |
+| V9 | PE | [Pe class.jpg](https://commons.wikimedia.org/wiki/File:Pe_class.jpg) | Linsmaim | CC BY-SA 4.0 |
+| V9 | Science | [2-home.jpg](https://commons.wikimedia.org/wiki/File:2-home.jpg) | Csacademyschool | CC BY-SA 4.0 |
+| V9 | term | [1911 Ottoman Calendar.jpg](https://commons.wikimedia.org/wiki/File:1911_Ottoman_Calendar.jpg) | Unknown authorUnknown author | Public domain |
+| V9 | test / exam | [Exam Hall.jpeg](https://commons.wikimedia.org/wiki/File:Exam_Hall.jpeg) | Wing045 | CC BY 3.0 |
+| V9 | timetable | [Edt.png](https://commons.wikimedia.org/wiki/File:Edt.png) | Tototomy7614 | CC BY-SA 3.0 |
+| V9 | check | ["Be sure it's right, check and double check" - NARA - 513934.jpg](https://commons.wikimedia.org/wiki/File:%22Be_sure_it%27s_right,_check_and_double_check%22_-_NARA_-_513934.jpg) | Unknown authorUnknown author or not provided | Public domain |
+| V9 | choose | [VocaDi-School,Pencilcase.jpeg](https://commons.wikimedia.org/wiki/File:VocaDi-School,Pencilcase.jpeg) | Compiled by chris 論 (for the individual photographers see the sources section) | CC BY-SA 4.0 |
+| V9 | fail | [Bored Angel at Mardi Gras.jpg](https://commons.wikimedia.org/wiki/File:Bored_Angel_at_Mardi_Gras.jpg) | Bridget Coila | CC BY-SA 2.0 |
+| V9 | know | [A fourth grade student raises his hand to answer questions regarding the Bill of Rights during Constitution Week at Bitburg Elementary School on Bitburg Annex, Germany, Sept 120920-F-VI983-021.jpg](https://commons.wikimedia.org/wiki/File:A_fourth_grade_student_raises_his_hand_to_answer_questions_regarding_the_Bill_of_Rights_during_Constitution_Week_at_Bitburg_Elementary_School_on_Bitburg_Annex,_Germany,_Sept_120920-F-VI983-021.jpg) | Airman 1st Class Gustavo Castillo | Public domain |
+| V9 | learn | [A girl studying.jpg](https://commons.wikimedia.org/wiki/File:A_girl_studying.jpg) | Yurii Efremov | CC BY-SA 4.0 |
+| V9 | miss | [Missed The Bus - geograph.org.uk - 477918.jpg](https://commons.wikimedia.org/wiki/File:Missed_The_Bus_-_geograph.org.uk_-_477918.jpg) | Adam Ward | CC BY-SA 2.0 |
+| V9 | pass | [Elementary Graduation in the Philippines.jpg](https://commons.wikimedia.org/wiki/File:Elementary_Graduation_in_the_Philippines.jpg) | Julan Shirwod Nueva | CC BY-SA 4.0 |
+| V9 | remember | [0688-vector-orange-man-thinking.jpg](https://commons.wikimedia.org/wiki/File:0688-vector-orange-man-thinking.jpg) | LeoBlanchette | CC0 |
+| V9 | study | [Biblioteca Piloto del Caribe Sala.jpg](https://commons.wikimedia.org/wiki/File:Biblioteca_Piloto_del_Caribe_Sala.jpg) | Wbohorquezm | CC BY-SA 3.0 |
+| V9 | teach | [A college professor teaching in a university classroom full of students in Tennessee, United States 05.jpg](https://commons.wikimedia.org/wiki/File:A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee,_United_States_05.jpg) | Harrison Keely | CC BY 4.0 |
+| V9 | boring | [ABoredChild.jpg](https://commons.wikimedia.org/wiki/File:ABoredChild.jpg) | Respublika Narodnaya | CC BY-SA 4.0 |
+| V9 | correct | [Green Check mark.jpg](https://commons.wikimedia.org/wiki/File:Green_Check_mark.jpg) | Flamurai | CC BY-SA 3.0 |
+| V9 | easy | [Academic dishonesty.jpg](https://commons.wikimedia.org/wiki/File:Academic_dishonesty.jpg) | RyanMinkoff | CC BY-SA 4.0 |
+| V9 | fun | [01 May 2015 Savannah Districts "Bring Your Kids to Work Day" (17220633029).jpg](https://commons.wikimedia.org/wiki/File:01_May_2015_Savannah_Districts_%22Bring_Your_Kids_to_Work_Day%22_(17220633029).jpg) | U.S. Army Corps of Engineers Savannah District | Public domain |
+| V9 | hard | [9 of 365 Frustration.jpg](https://commons.wikimedia.org/wiki/File:9_of_365_Frustration.jpg) | Tanya Little | CC BY-SA 2.0 |
+| V9 | interesting | [Every Child born a Scientist.jpg](https://commons.wikimedia.org/wiki/File:Every_Child_born_a_Scientist.jpg) | NikmaramEmma | CC BY-SA 4.0 |
+| V9 | right | [Check Mark (NIH BioArt 706 - 788903).png](https://commons.wikimedia.org/wiki/File:Check_Mark_(NIH_BioArt_706_-_788903).png) | Courtesy of NIAID
+
+Ryan Kissinger | Public domain |
+| V9 | wrong | ["An ostrich only thinks he "covers up." - NARA - 513846.jpg](https://commons.wikimedia.org/wiki/File:%22An_ostrich_only_thinks_he_%22covers_up.%22_-_NARA_-_513846.jpg) | Packer, poster artist, Artist (NARA record: 8467744) | Public domain |
+| V9 | be interested in | [20240824EJ0067 - Flickr - Library of Congress Life.jpg](https://commons.wikimedia.org/wiki/File:20240824EJ0067_-_Flickr_-_Library_of_Congress_Life.jpg) | Library of Congress Life | CC0 |
+| V9 | cheat in a test / an exam | [Cheating.JPG](https://commons.wikimedia.org/wiki/File:Cheating.JPG) | Hariadhi, myself | CC BY 2.5 |
+| V9 | do (your) homework | [Parent helps child with homework during afternoon study session at home.jpg](https://commons.wikimedia.org/wiki/File:Parent_helps_child_with_homework_during_afternoon_study_session_at_home.jpg) | Shixart1985 | CC BY 2.0 |
+| V9 | fail / pass a test / an exam | [CoW wyWW8AQwcei.jpg](https://commons.wikimedia.org/wiki/File:CoW_wyWW8AQwcei.jpg) | Natchristie | CC BY-SA 4.0 |
+| V9 | find something hard / easy | [Bali, Young boy, Balinese child, Toddler, East Bali, Indonesia.jpg](https://commons.wikimedia.org/wiki/File:Bali,_Young_boy,_Balinese_child,_Toddler,_East_Bali,_Indonesia.jpg) | Vyacheslav Argenberg | CC BY 4.0 |
+| V9 | get a good / bad mark | [School grading on a ten-point scale.jpg](https://commons.wikimedia.org/wiki/File:School_grading_on_a_ten-point_scale.jpg) | Graphique38 | CC BY 4.0 |
+| V9 | go to school | [Amish - On the way to school by Gadjoboy-crop.jpg](https://commons.wikimedia.org/wiki/File:Amish_-_On_the_way_to_school_by_Gadjoboy-crop.jpg) | Gadjoboy from flickr.com - https://www.flickr.com/photos/gadjoboy/ | CC BY 2.0 |
+| V9 | have / take / do a test / an exam | [Aula de exámenes Caminos.jpg](https://commons.wikimedia.org/wiki/File:Aula_de_ex%C3%A1menes_Caminos.jpg) | Snooze123 | CC BY-SA 4.0 |
+| V9 | make a mistake | [A Fish Rubber (Eraser).jpg](https://commons.wikimedia.org/wiki/File:A_Fish_Rubber_(Eraser).jpg) | Waderwoder | CC BY-SA 4.0 |
+| V9 | pay attention to | [Photo with children using material for music lessons 2.jpg](https://commons.wikimedia.org/wiki/File:Photo_with_children_using_material_for_music_lessons_2.jpg) | Christine Marijana West | CC BY-SA 4.0 |
