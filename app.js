@@ -34,6 +34,7 @@
     play: '<polygon points="6 3 20 12 6 21 6 3"/>',
     check: '<path d="M20 6 9 17l-5-5"/>',
     x: '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
+    az: '<path d="m3 16 4 4 4-4"/><path d="M7 20V4"/><path d="M20 8h-5"/><path d="M15 10V6.5a2.5 2.5 0 0 1 5 0V10"/><path d="M15 14h5l-5 6h5"/>',
     again: '<path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/>'
   };
   const icon = (name) =>
@@ -377,15 +378,20 @@
   try { doneGroups = new Set(JSON.parse(store.get("ew1-verbs-done") || "[]")); } catch { doneGroups = new Set(); }
   const saveDone = () => store.set("ew1-verbs-done", JSON.stringify([...doneGroups]));
   let vtest = store.get("ew1-verbs-test") === "1";
+  /* A–Z view: one alphabetical table instead of the sound-pattern groups */
+  let vaz = store.get("ew1-verbs-az") === "1";
+  const GROUP_OF = Object.fromEntries(GROUPS.flatMap((g) => g.verbs.map((v) => [v.v1, g])));
+  const VERBS_AZ = Object.values(VERB).sort((a, b) => a.v1.localeCompare(b.v1, "en"));
 
   const formCells = (v) =>
     `<td class="vt__f" lang="en" tabindex="-1">${marked(v.v2)}</td><td class="vt__f" lang="en">${marked(v.v3)}</td>`;
   const hiddenCells = (v) =>
     `<td class="vt__hidden" colspan="2"><button class="vt__reveal" type="button" data-action="vreveal" data-verb="${esc(v.v1)}">${icon("eye")}<span>Eslang, keyin bosing</span></button></td>`;
 
-  function verbRow(v) {
+  function verbRow(v, withGroup = false) {
+    const g = withGroup && GROUP_OF[v.v1];
     return `<tr>
-        <th class="vt__v1" scope="row"><span lang="en">${esc(v.v1)}</span><span class="vt__uz" lang="uz">${esc(v.uz)}</span>${v.note ? `<span class="vt__note">${esc(v.note)}</span>` : ""}</th>
+        <th class="vt__v1" scope="row"><span lang="en">${esc(v.v1)}</span><span class="vt__uz" lang="uz">${esc(v.uz)}</span>${v.note ? `<span class="vt__note">${esc(v.note)}</span>` : ""}${g ? `<a class="vt__grp" href="#/verbs/${g.id}">${esc(g.name)}</a>` : ""}</th>
         ${vtest ? hiddenCells(v) : formCells(v)}
         <td class="vt__say">${sayButton("say", v.au, v.tts || verbSay(v), `Tinglash: ${verbSay(v)}`)}</td>
       </tr>`;
@@ -401,7 +407,7 @@
         </header>
         <table class="vt" aria-labelledby="g-${g.id}-title">
           <thead><tr><th scope="col">1-shakl</th><th scope="col">2-shakl</th><th scope="col">3-shakl</th><th scope="col"><span class="sr-only">Tinglash</span></th></tr></thead>
-          <tbody>${g.verbs.map(verbRow).join("")}</tbody>
+          <tbody>${g.verbs.map((v) => verbRow(v)).join("")}</tbody>
         </table>
         <footer class="vgroup__foot">
           <button class="btn btn--ghost btn--sm" type="button" data-action="practice" data-group="${g.id}">${icon("play")}Mashq</button>
@@ -458,8 +464,34 @@
       </div>`;
   }
 
-  function verbsHTML() {
-    const stages = VERBS.stages.map((s, i) => `
+  function azHTML() {
+    return `
+      <section class="stage" aria-labelledby="stage-az">
+        <header class="stage__head">
+          <span class="stage__n" aria-hidden="true">A–Z</span>
+          <div>
+            <h2 class="stage__title" id="stage-az">Barcha fe’llar alifbo tartibida</h2>
+            <p class="stage__lead">${VERBS_TOTAL} ta fe’l A dan Z gacha. Har bir fe’l ostida u qaysi guruhga kirishi yozilgan: bossangiz, guruhlar ko‘rinishida o‘sha guruh ochiladi.</p>
+          </div>
+        </header>
+        <article class="vgroup vgroup--az" aria-labelledby="stage-az">
+          <table class="vt" aria-labelledby="stage-az">
+            <thead><tr><th scope="col">1-shakl</th><th scope="col">2-shakl</th><th scope="col">3-shakl</th><th scope="col"><span class="sr-only">Tinglash</span></th></tr></thead>
+            <tbody>${VERBS_AZ.map((v) => verbRow(v, true)).join("")}</tbody>
+          </table>
+        </article>
+      </section>`;
+  }
+
+  const azButton = () =>
+    `${icon(vaz ? "grid" : "az")}<span>${vaz ? "Guruhlar bo‘yicha" : "A–Z tartibda"}</span>`;
+
+  function verbListHTML() {
+    return vaz ? azHTML() : stagesHTML();
+  }
+
+  function stagesHTML() {
+    return VERBS.stages.map((s, i) => `
       <section class="stage" aria-labelledby="stage-${s.id}">
         <header class="stage__head">
           <span class="stage__n" aria-hidden="true">${i + 1}</span>
@@ -470,6 +502,9 @@
         </header>
         <div class="stage__groups">${s.groups.map(groupHTML).join("")}</div>
       </section>`).join("");
+  }
+
+  function verbsHTML() {
     return `
       <div class="verbs">
         <header class="verbs__head">
@@ -481,6 +516,7 @@
             ${progressHTML()}
             <div class="verbs__actions">
               <button class="btn" type="button" data-action="practice" data-group="mix">${icon("shuffle")}Aralash mashq</button>
+              <button class="toggle" type="button" data-action="vaz" aria-pressed="${vaz}">${azButton()}</button>
               <button class="toggle" type="button" data-action="vtest" aria-pressed="${vtest}">${icon(vtest ? "eye" : "eyeOff")}<span>${vtest ? "Hammasini ko‘rsatish" : "Test rejimi"}</span></button>
             </div>
           </div>
@@ -495,7 +531,7 @@
         </section>
 
         ${planHTML()}
-        ${stages}
+        <div id="vlist">${verbListHTML()}</div>
       </div>`;
   }
 
@@ -735,6 +771,15 @@
       el?.classList.add("is-target");
       el?.scrollIntoView({ block: "center" });
     } else if (route.view === "verbs" && route.group) {
+      if (vaz) {
+        /* a group link (plan chip or the A–Z table) opens the grouped view */
+        vaz = false;
+        store.set("ew1-verbs-az", "0");
+        const list = document.getElementById("vlist");
+        if (list) list.innerHTML = verbListHTML();
+        const b = main.querySelector('[data-action="vaz"]');
+        if (b) { b.setAttribute("aria-pressed", "false"); b.innerHTML = azButton(); }
+      }
       main.querySelectorAll(".vgroup.is-target").forEach((el) => el.classList.remove("is-target"));
       const g = document.getElementById(`g-${route.group}`);
       g?.classList.add("is-target");
@@ -793,6 +838,13 @@
     } else if (action === "preveal") {
       act.closest(".phrase")?.classList.add("is-open");
       act.closest(".phrase")?.querySelector(".ans .say")?.focus({ preventScroll: true });
+    } else if (action === "vaz") {
+      vaz = !vaz;
+      store.set("ew1-verbs-az", vaz ? "1" : "0");
+      const list = document.getElementById("vlist");
+      if (list) list.innerHTML = verbListHTML();
+      act.setAttribute("aria-pressed", String(vaz));
+      act.innerHTML = azButton();
     } else if (action === "vtest") {
       vtest = !vtest;
       store.set("ew1-verbs-test", vtest ? "1" : "0");

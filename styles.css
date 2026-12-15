@@ -1277,3 +1277,17 @@ dialog:modal { overscroll-behavior: contain; }
 @media (max-width: 460px) {
   .brand__text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 }
+
+/* ---------- irregular verbs: A–Z view ---------- */
+#stage-az, .vgroup--az { scroll-margin-top: 6rem; }
+.stage:has(#stage-az) .stage__n { font-size: 2.2rem; white-space: nowrap; }
+.vt__grp {
+  display: inline-block;
+  margin-top: .2rem;
+  font-size: .72rem;
+  font-weight: 600;
+  color: var(--muted);
+  text-decoration: none;
+  border-bottom: 1px dashed currentColor;
+}
+.vt__grp:hover { color: var(--ink); }
