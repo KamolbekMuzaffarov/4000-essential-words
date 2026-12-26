@@ -99,11 +99,29 @@ export function speak(text, { clip, button, onWord, onEnd } = {}) {
 export const sayBtn = (text, clip, cls = "") =>
   `<button class="say ${cls}" type="button" data-say="${esc(text)}"${clip ? ` data-clip="${esc(clip)}"` : ""} aria-label="Tinglash: ${esc(text)}">${icon("volume-2")}</button>`;
 
-export const figure = (src, alt = "", { eager = false, w = 160, h = 120, cls = "" } = {}) =>
-  `<img src="${esc(src)}" alt="${esc(alt)}" width="${w}" height="${h}" class="${cls}" ${eager ? "" : 'loading="lazy"'} decoding="async">`;
+/* A photograph. Files kept on Wikimedia Commons are asked for with CORS so the service worker can store them.
+   One that does not load gives way to a plain hatched tile (see the error listener below). */
+export const figure = (src, alt = "", { eager = false, w = 500, h = 375, cls = "" } = {}) => src
+  ? `<img src="${esc(src)}" alt="${esc(alt)}" width="${w}" height="${h}" class="${cls}${h > w ? " tall" : ""}"${/^https/.test(src) ? ' crossorigin="anonymous" referrerpolicy="no-referrer"' : ""} ${eager ? "" : 'loading="lazy"'} decoding="async">`
+  : `<span class="no-pic ${cls}"></span>`;
+document.addEventListener("error", (e) => {
+  if (e.target.tagName !== "IMG") return;
+  const s = document.createElement("span");
+  s.className = `no-pic ${e.target.className}`;
+  e.target.replaceWith(s);
+}, true);
 
 export const credit = (img) =>
   `<a class="credit" href="${esc(img.source)}" target="_blank" rel="noopener noreferrer">Surat: ${esc(img.artist || "Wikimedia Commons")}, ${esc(img.license)}</a>`;
+
+/* What this reader has already opened, kept on the device: words by "set/word", chapters by page id. */
+const SEEN = "re-seen";
+export const seen = () => { try { return new Set(JSON.parse(store.get(SEEN) || "[]")); } catch { return new Set(); } };
+export const see = (id) => { const s = seen(); if (!s.has(id)) { s.add(id); store.set(SEEN, JSON.stringify([...s])); } };
+
+/* A row of choices with one white pill on the chosen one. */
+export const segment = (name, options, on, label) =>
+  `<div class="seg" role="group" aria-label="${esc(label)}">${options.map(([k, l, ic]) => `<button type="button" data-seg="${name}" data-v="${k}" aria-pressed="${String(k) === String(on)}">${ic ? icon(ic) : ""}<span>${T(l)}</span></button>`).join("")}</div>`;
 
 export const pager = (prev, next) => `
   <nav class="pager" aria-label="Oldingi va keyingi">

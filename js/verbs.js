@@ -19,12 +19,12 @@ function listHTML() {
   const d = done();
   if (flag("ew1-verbs-az")) {
     const all = groups().flatMap((g) => g.verbs.map((v) => [v, g])).sort((a, b) => a[0].v1.localeCompare(b[0].v1, "en"));
-    return `<div class="panel">${table(all.map(([v, g]) => row(v, g)).join(""))}</div>`;
+    return `<div class="pane">${table(all.map(([v, g]) => row(v, g)).join(""))}</div>`;
   }
   return V.stages.map((s, i) => `
     <section class="block"><h2>${i + 1}. ${T(s.title)}</h2><p class="lead">${T(s.lead)}</p>
       <div class="vgroups">${s.groups.map((g) => `
-        <article class="panel vgroup" id="g-${g.id}"><h3 tabindex="-1" lang="en">${T(g.name)}</h3><p>${bracketed(g.rule)}</p>${table(g.verbs.map((v) => row(v)).join(""))}
+        <article class="pane vgroup" id="g-${g.id}"><h3 tabindex="-1" lang="en">${T(g.name)}</h3><p>${bracketed(g.rule)}</p>${table(g.verbs.map((v) => row(v)).join(""))}
           <footer><button class="chip" type="button" data-act="practice" data-g="${g.id}">${icon("play")}Mashq</button>
           <button class="chip" type="button" data-act="done" data-g="${g.id}" aria-pressed="${d.has(g.id)}">${icon("check")}Yodladim</button></footer></article>`).join("")}</div></section>`).join("");
 }
@@ -33,7 +33,7 @@ function planHTML() {
   const G = Object.fromEntries(groups().map((g) => [g.id, g]));
   const by = Object.fromEntries(V.plan.map((p) => [p.day, p.new]));
   const links = (ids) => ids.map((id) => `<a href="#/verbs/${id}" lang="en">${T(G[id].name)}</a>`).join("");
-  return `<details class="panel plan"><summary>${icon("list")}7 kunlik reja</summary><p>Har kuni yangi guruh o‘rganing, oldingilarini esa ertasiga va 3 kundan keyin yana ko‘ring.</p>
+  return `<details class="pane plan"><summary>${icon("list")}7 kunlik reja</summary><p>Har kuni yangi guruh o‘rganing, oldingilarini esa ertasiga va 3 kundan keyin yana ko‘ring.</p>
     <div class="scroll"><table class="grid-table"><thead><tr><th scope="col">Kun</th><th scope="col">Yangi</th><th scope="col">Takrorlash</th></tr></thead><tbody>${V.plan.map((p) => `<tr><th scope="row">${p.day}</th><td class="links">${p.new.length ? links(p.new) : "Hammasi aralash"}</td><td class="links">${links([1, 3, 6].map((n) => p.day - n).filter((x) => x > 0).flatMap((x) => by[x]))}</td></tr>`).join("")}</tbody></table></div></details>`;
 }
 
@@ -105,7 +105,7 @@ export async function phrasesPage() {
       <button class="chip" type="button" data-act="hide-ans" aria-pressed="${hide}">${icon(hide ? "eye" : "eye-off")}<span>${hide ? "Javoblarni ko‘rsatish" : "Javoblarni yashirish"}</span></button></header>
     <p class="hook wide">${icon("brain")}<span><b>Esda tuting</b> <span lang="en">nothing, nobody, nowhere, never</span> so‘zlarining o‘zi inkor. Ular bilan <span lang="en">not</span> ishlatilmaydi: <span lang="en">I saw nothing</span> yoki <span lang="en">I didn’t see anything</span>.</span></p>
     <ol class="phrases${hide ? " no-ans" : ""}">${P.map((p, i) => `
-      <li class="phrase" id="p-${p.n}"><div class="ph-pic">${figure(p.img.src, "", { eager: i < 2, w: p.img.w, h: p.img.h })}${credit(p.img)}</div>
+      <li class="phrase pane" id="p-${p.n}"><div class="ph-pic">${figure(p.img.src, "", { eager: i < 2, w: p.img.w, h: p.img.h })}${credit(p.img)}</div>
         <div><div class="ph-q"><h2 lang="en" tabindex="-1">${T(p.q)}</h2>${sayBtn(p.q)}</div><p>${T(p.uz)}</p>
         <ul>${ans("yes", "+", p.yes, p.yesUz)}${ans("no", "−", p.no, p.noUz)}</ul>
         <button class="recall" type="button" data-act="show-ans">${icon("eye")}Javobni o‘ylang, keyin bosing</button></div></li>`).join("")}</ol>

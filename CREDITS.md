@@ -830,3 +830,91 @@ Ryan Kissinger | Public domain |
 | V9 | have / take / do a test / an exam | [Aula de exámenes Caminos.jpg](https://commons.wikimedia.org/wiki/File:Aula_de_ex%C3%A1menes_Caminos.jpg) | Snooze123 | CC BY-SA 4.0 |
 | V9 | make a mistake | [A Fish Rubber (Eraser).jpg](https://commons.wikimedia.org/wiki/File:A_Fish_Rubber_(Eraser).jpg) | Waderwoder | CC BY-SA 4.0 |
 | V9 | pay attention to | [Photo with children using material for music lessons 2.jpg](https://commons.wikimedia.org/wiki/File:Photo_with_children_using_material_for_music_lessons_2.jpg) | Christine Marijana West | CC BY-SA 4.0 |
+
+## To‘plam va kitob suratlari / Word sets and readers
+
+These files are shown straight from Wikimedia Commons.
+
+| File | Author | Licence |
+| --- | --- | --- |
+| [Giraffe portrait. (10622766983).jpg](https://commons.wikimedia.org/wiki/File:Giraffe_portrait._(10622766983).jpg) | Bernard Spragg | CC0 |
+| [Giraffe Portrait.jpg](https://commons.wikimedia.org/wiki/File:Giraffe_Portrait.jpg) | Eric Kilby | CC BY-SA 2.0 |
+| [Sunlight on beech leaves in Gullmarsskogen ravine 6.jpg](https://commons.wikimedia.org/wiki/File:Sunlight_on_beech_leaves_in_Gullmarsskogen_ravine_6.jpg) | W.carter | CC0 |
+| [Old tiled roof in Lahälla.jpg](https://commons.wikimedia.org/wiki/File:Old_tiled_roof_in_Lah%C3%A4lla.jpg) | W.carter | CC0 |
+| [Giraffes Necking Crossed Mara Serengeti Oct26 A7CR 15811.jpg](https://commons.wikimedia.org/wiki/File:Giraffes_Necking_Crossed_Mara_Serengeti_Oct26_A7CR_15811.jpg) | Timothy A. Gonsalves | CC BY-SA 4.0 |
+| [Eye closeup.jpg](https://commons.wikimedia.org/wiki/File:Eye_closeup.jpg) | Dzenanz | Public domain |
+| [Life - Flickr - ~crystalina~.jpg](https://commons.wikimedia.org/wiki/File:Life_-_Flickr_-_~crystalina~.jpg) | ~crystalina~ | CC BY 2.0 |
+| [Squid komodo.jpg](https://commons.wikimedia.org/wiki/File:Squid_komodo.jpg) | Nhobgood | CC BY-SA 3.0 |
+| [Lion with open mouth.jpg](https://commons.wikimedia.org/wiki/File:Lion_with_open_mouth.jpg) | Oscarem65 | CC BY-SA 4.0 |
+| [Keel-billed Toucan (7422589178).jpg](https://commons.wikimedia.org/wiki/File:Keel-billed_Toucan_(7422589178).jpg) | cuatrok77 | CC BY 2.0 |
+| [Kuechenmesser damaszener.jpg](https://commons.wikimedia.org/wiki/File:Kuechenmesser_damaszener.jpg) | Kmtextor | CC BY-SA 4.0 |
+| [Calamar de arrecifes (Sepioteuthis lessoniana), Nosy Iranja, Madagascar, 2025-09-17, DD 134.jpg](https://commons.wikimedia.org/wiki/File:Calamar_de_arrecifes_(Sepioteuthis_lessoniana),_Nosy_Iranja,_Madagascar,_2025-09-17,_DD_134.jpg) | Diego Delso | CC BY-SA 4.0 |
+| [Cyclones vs SI Yankees 2019-06-23 td 127b - Carlos Gallardo.jpg](https://commons.wikimedia.org/wiki/File:Cyclones_vs_SI_Yankees_2019-06-23_td_127b_-_Carlos_Gallardo.jpg) | Tdorante10 | CC BY-SA 4.0 |
+| [Apodemus sylvaticus (Sardinia).jpg](https://commons.wikimedia.org/wiki/File:Apodemus_sylvaticus_(Sardinia).jpg) | Hans Hillewaert | CC BY-SA 3.0 |
+| [A mouse in a hole in a wall 2.jpg](https://commons.wikimedia.org/wiki/File:A_mouse_in_a_hole_in_a_wall_2.jpg) | Sérgio R R Santos | CC0 |
+| [African bull elephant Tanzania.jpg](https://commons.wikimedia.org/wiki/File:African_bull_elephant_Tanzania.jpg) | Geir Kiste | CC BY-SA 3.0 |
+| [Closed Eyes Cat 0678-1.jpg](https://commons.wikimedia.org/wiki/File:Closed_Eyes_Cat_0678-1.jpg) | Gary Dee | CC BY-SA 4.0 |
+| [Babbage Difference Engine (Power Supply - close-up).jpg](https://commons.wikimedia.org/wiki/File:Babbage_Difference_Engine_(Power_Supply_-_close-up).jpg) | Jitze Couperus | CC BY 2.0 |
+| [Man handing flowers to a toddler.jpg](https://commons.wikimedia.org/wiki/File:Man_handing_flowers_to_a_toddler.jpg) | Shixart1985 | CC BY 2.0 |
+| [Guide dog at the end of the road A Gate Town Hall Railway Station Sydney P1350256.jpg](https://commons.wikimedia.org/wiki/File:Guide_dog_at_the_end_of_the_road_A_Gate_Town_Hall_Railway_Station_Sydney_P1350256.jpg) | John Robert McPherson | CC BY-SA 4.0 |
+| [Black and gray mackerel tabby cat at night in Tuntorp 1.jpg](https://commons.wikimedia.org/wiki/File:Black_and_gray_mackerel_tabby_cat_at_night_in_Tuntorp_1.jpg) | W.carter | CC BY-SA 4.0 |
+| [View along the light tunnel leading into King's Cross St Pancras tube station - geograph.org.uk - 5603663.jpg](https://commons.wikimedia.org/wiki/File:View_along_the_light_tunnel_leading_into_King%27s_Cross_St_Pancras_tube_station_-_geograph.org.uk_-_5603663.jpg) | Robert Lamb | CC BY-SA 2.0 |
+| [Atlantic Puffin Fratercula arctica.jpg](https://commons.wikimedia.org/wiki/File:Atlantic_Puffin_Fratercula_arctica.jpg) | Andreas Trepte | CC BY-SA 2.5 |
+| [Puffin (Fratercula arctica) in burrow.jpg](https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica)_in_burrow.jpg) | Charles J. Sharp | CC BY-SA 4.0 |
+| [Melospiza georgiana, face closeup 2013-03-13-15.25 (8557488369).jpg](https://commons.wikimedia.org/wiki/File:Melospiza_georgiana,_face_closeup_2013-03-13-15.25_(8557488369).jpg) | Sam Droege | Public domain |
+| [Ladybird(and my finger --)) (2683324302).jpg](https://commons.wikimedia.org/wiki/File:Ladybird(and_my_finger_--))_(2683324302).jpg) | allen watkin | CC BY-SA 2.0 |
+| [Hutton's chick Te Rae of Atiu.jpg](https://commons.wikimedia.org/wiki/File:Hutton%27s_chick_Te_Rae_of_Atiu.jpg) | Ailsa McGH | CC BY-SA 4.0 |
+| [A gull chick and a hatching egg.jpg](https://commons.wikimedia.org/wiki/File:A_gull_chick_and_a_hatching_egg.jpg) | US FWS Alaska | Public domain |
+| [Seabird Cliffs at South Stack, Holy Island – June 2025.jpg](https://commons.wikimedia.org/wiki/File:Seabird_Cliffs_at_South_Stack,_Holy_Island_%E2%80%93_June_2025.jpg) | TXGemGem | CC BY-SA 4.0 |
+| [Bird-nest-with-eggs-Sitia-Crete.jpg](https://commons.wikimedia.org/wiki/File:Bird-nest-with-eggs-Sitia-Crete.jpg) | Petro Stelte | CC BY-SA 4.0 |
+| [Cotton boll, Floyd County, GA, US.jpg](https://commons.wikimedia.org/wiki/File:Cotton_boll,_Floyd_County,_GA,_US.jpg) | Bubba73 | CC BY-SA 4.0 |
+| [Pink Rose Closeup With Black Background.jpg](https://commons.wikimedia.org/wiki/File:Pink_Rose_Closeup_With_Black_Background.jpg) | AsaQuathern | CC BY 4.0 |
+| [Motorola DynaTAC and Samsung Galaxy Note Edge.jpg](https://commons.wikimedia.org/wiki/File:Motorola_DynaTAC_and_Samsung_Galaxy_Note_Edge.jpg) | Umut Çolak | Public domain |
+| [Black smartphone in hand (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Black_smartphone_in_hand_(Unsplash).jpg) | Dennis Cortés | CC0 |
+| [Portrait of Thomas Edison. (a58983789f7e415baa7536a73d1ae9a5).jpg](https://commons.wikimedia.org/wiki/File:Portrait_of_Thomas_Edison._(a58983789f7e415baa7536a73d1ae9a5).jpg) | Wikimedia Commons | Public domain |
+| [Earth globe at Eden Project - geograph.org.uk - 6363951.jpg](https://commons.wikimedia.org/wiki/File:Earth_globe_at_Eden_Project_-_geograph.org.uk_-_6363951.jpg) | Marika Reinholds | CC BY-SA 2.0 |
+| [Vegetable Seller 2.jpg](https://commons.wikimedia.org/wiki/File:Vegetable_Seller_2.jpg) | Wilfredo Rodríguez | CC0 |
+| [Motion (5876566339).jpg](https://commons.wikimedia.org/wiki/File:Motion_(5876566339).jpg) | Tiago Pádua | CC BY 2.0 |
+| [DSC 7821 A tall glass of cola with ice and a white straw sits on a table softly lit against a blurred evening backdrop of warm bokeh lights.jpg](https://commons.wikimedia.org/wiki/File:DSC_7821_A_tall_glass_of_cola_with_ice_and_a_white_straw_sits_on_a_table_softly_lit_against_a_blurred_evening_backdrop_of_warm_bokeh_lights.jpg) | PattayaPatrol | CC BY-SA 4.0 |
+| [Würfelzucker -- 2018 -- 3564.jpg](https://commons.wikimedia.org/wiki/File:W%C3%BCrfelzucker_--_2018_--_3564.jpg) | Dietmar Rabich | CC BY-SA 4.0 |
+| [Stationery Holder Made from a Reused Aluminium Can.jpg](https://commons.wikimedia.org/wiki/File:Stationery_Holder_Made_from_a_Reused_Aluminium_Can.jpg) | Zohasheikh | CC BY-SA 4.0 |
+| [Engystol (pills).jpg](https://commons.wikimedia.org/wiki/File:Engystol_(pills).jpg) | RoodyAlien | CC BY 4.0 |
+| [020260524 140002 Red wine in glass.jpg](https://commons.wikimedia.org/wiki/File:020260524_140002_Red_wine_in_glass.jpg) | Auctor quaerendae | CC BY-SA 4.0 |
+| [Close-up of Lady Justice statue holding scales, symbolizing justice and fairness.jpg](https://commons.wikimedia.org/wiki/File:Close-up_of_Lady_Justice_statue_holding_scales,_symbolizing_justice_and_fairness.jpg) | DP Singh Bhullar | CC BY-SA 4.0 |
+| [Overview of old pharmacy at Loket castle in Loket, Sokolov District.JPG](https://commons.wikimedia.org/wiki/File:Overview_of_old_pharmacy_at_Loket_castle_in_Loket,_Sokolov_District.JPG) | Jiří Sedláček | CC BY-SA 4.0 |
+| [Registan - Gusjer.jpg](https://commons.wikimedia.org/wiki/File:Registan_-_Gusjer.jpg) | Gustavo Jeronimo | CC BY 2.0 |
+| [Kalan Minaret 02.jpg](https://commons.wikimedia.org/wiki/File:Kalan_Minaret_02.jpg) | Bgag | CC0 |
+| [Xiva kalta minor.jpg](https://commons.wikimedia.org/wiki/File:Xiva_kalta_minor.jpg) | Bosinus | CC BY-SA 3.0 |
+| [Ташкент, Афросиаб на вокзале.jpg](https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82,_%D0%90%D1%84%D1%80%D0%BE%D1%81%D0%B8%D0%B0%D0%B1_%D0%BD%D0%B0_%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB%D0%B5.jpg) | Nikolai Bulykin | CC BY-SA 4.0 |
+| [Residential houses in Lappeenranta - Flickr - anantal (1).jpg](https://commons.wikimedia.org/wiki/File:Residential_houses_in_Lappeenranta_-_Flickr_-_anantal_(1).jpg) | Ananta Bhadra Lamichhane | CC BY 2.0 |
+| [Large Cardboard Moving Box Taped Closed (32067345357).jpg](https://commons.wikimedia.org/wiki/File:Large_Cardboard_Moving_Box_Taped_Closed_(32067345357).jpg) | HireAHelper | CC BY 2.0 |
+| [Concentration (108453577).jpeg](https://commons.wikimedia.org/wiki/File:Concentration_(108453577).jpeg) | Antonio Careses | CC BY 3.0 |
+| [Jeu de Rubik's cube dans les mains.jpg](https://commons.wikimedia.org/wiki/File:Jeu_de_Rubik%27s_cube_dans_les_mains.jpg) | Cornélie Pamela | CC BY-SA 4.0 |
+| [View of the Kaunas Town Hall Square with the Kaunas Cathedral Basilica and restaurants terraces in 2023.jpg](https://commons.wikimedia.org/wiki/File:View_of_the_Kaunas_Town_Hall_Square_with_the_Kaunas_Cathedral_Basilica_and_restaurants_terraces_in_2023.jpg) | dave massie | CC BY 2.0 |
+| [An Uzbek woman baking bread in a tandoor1.jpg](https://commons.wikimedia.org/wiki/File:An_Uzbek_woman_baking_bread_in_a_tandoor1.jpg) | Sinchalak Musulmon | CC BY-SA 4.0 |
+| [Old Books 01.JPG](https://commons.wikimedia.org/wiki/File:Old_Books_01.JPG) | Ch. Maderthoner | CC0 |
+| [Smiling mother and daughter in her arms.jpg](https://commons.wikimedia.org/wiki/File:Smiling_mother_and_daughter_in_her_arms.jpg) | Basile Morin | CC BY-SA 4.0 |
+| [Walking in the park (1643846208).jpg](https://commons.wikimedia.org/wiki/File:Walking_in_the_park_(1643846208).jpg) | Ian Mackenzie | CC BY 2.0 |
+| [Bratan Bali Indonesia Grandfather-and-grandson-after-Puja-01.jpg](https://commons.wikimedia.org/wiki/File:Bratan_Bali_Indonesia_Grandfather-and-grandson-after-Puja-01.jpg) | CEphoto, Uwe Aranas | CC BY-SA 3.0 |
+| [Verjaardag prinses Margriet. De prinsessen Beatrix en Irene spelen met de door h, Bestanddeelnr 255-7946.jpg](https://commons.wikimedia.org/wiki/File:Verjaardag_prinses_Margriet._De_prinsessen_Beatrix_en_Irene_spelen_met_de_door_h,_Bestanddeelnr_255-7946.jpg) | Willem van de Poll | CC0 |
+| [Old woman of Margarita Island.jpg](https://commons.wikimedia.org/wiki/File:Old_woman_of_Margarita_Island.jpg) | Wilfredo Rodríguez | CC0 |
+| [Landscape Closeup of Disabled BIPOC Taking a Selfie.jpg](https://commons.wikimedia.org/wiki/File:Landscape_Closeup_of_Disabled_BIPOC_Taking_a_Selfie.jpg) | Disabledandhere | CC BY 4.0 |
+| [Businesswoman with beautiful curly hair in black uniform typing messages on her smartphone near window at home. (51533296489).jpg](https://commons.wikimedia.org/wiki/File:Businesswoman_with_beautiful_curly_hair_in_black_uniform_typing_messages_on_her_smartphone_near_window_at_home._(51533296489).jpg) | Nenad Stojkovic | CC BY 2.0 |
+| [Newborn feet nestled gently in a parent's hand highlighting the bond of love and care at home.jpg](https://commons.wikimedia.org/wiki/File:Newborn_feet_nestled_gently_in_a_parent%27s_hand_highlighting_the_bond_of_love_and_care_at_home.jpg) | Shixart1985 | CC BY 2.0 |
+| [A portrait of an old man of Bukhara.jpg](https://commons.wikimedia.org/wiki/File:A_portrait_of_an_old_man_of_Bukhara.jpg) | Jamshid Nurkulov | CC BY-SA 4.0 |
+| [Small crossbreed puppy.jpg](https://commons.wikimedia.org/wiki/File:Small_crossbreed_puppy.jpg) | Martin Vorel | CC BY-SA 4.0 |
+| [20260427Passengers wait for buses at Mizue Station.jpg](https://commons.wikimedia.org/wiki/File:20260427Passengers_wait_for_buses_at_Mizue_Station.jpg) | Eavesdropper6735 | CC BY 4.0 |
+| [Female doctor in uniform holding a glass of water closeup.jpg](https://commons.wikimedia.org/wiki/File:Female_doctor_in_uniform_holding_a_glass_of_water_closeup.jpg) | Shixart1985 | CC BY 2.0 |
+| [Card Payment (176811287).jpeg](https://commons.wikimedia.org/wiki/File:Card_Payment_(176811287).jpeg) | Mañico | CC0 |
+| [Grand Canyon Star Party - Telescope Lot 1611 (52962138746).jpg](https://commons.wikimedia.org/wiki/File:Grand_Canyon_Star_Party_-_Telescope_Lot_1611_(52962138746).jpg) | Grand Canyon NPS | Public domain |
+| [Bed in hotel room 5.jpg](https://commons.wikimedia.org/wiki/File:Bed_in_hotel_room_5.jpg) | Kurt Kaiser | CC0 |
+| [Men talking in the cold (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Men_talking_in_the_cold_(Unsplash).jpg) | Anna Vander Stel | CC0 |
+| [018 Human looking at the stars during Perseids with the Milky Way in the background Photo by Giles Laurent.jpg](https://commons.wikimedia.org/wiki/File:018_Human_looking_at_the_stars_during_Perseids_with_the_Milky_Way_in_the_background_Photo_by_Giles_Laurent.jpg) | Giles Laurent | CC BY-SA 4.0 |
+| [Beautiful girl listening to music with headphones.jpg](https://commons.wikimedia.org/wiki/File:Beautiful_girl_listening_to_music_with_headphones.jpg) | Lars Frantzen | CC BY-SA 4.0 |
+| [Spider web with fog droplets.jpg](https://commons.wikimedia.org/wiki/File:Spider_web_with_fog_droplets.jpg) | Brocken Inaglory | CC BY-SA 3.0 |
+| [Finale Europa Cup II AC Milan tegen HSV Hamburg 2-0. Aanvoerder Gianni Rivera me, Bestanddeelnr 921-3773.jpg](https://commons.wikimedia.org/wiki/File:Finale_Europa_Cup_II_AC_Milan_tegen_HSV_Hamburg_2-0._Aanvoerder_Gianni_Rivera_me,_Bestanddeelnr_921-3773.jpg) | Ron Kroon / Anefo | CC0 |
+| [Going home after school 01.jpg](https://commons.wikimedia.org/wiki/File:Going_home_after_school_01.jpg) | Kwameghana | CC0 |
+| [Modern collapsible balance scale for jewellers 1.jpg](https://commons.wikimedia.org/wiki/File:Modern_collapsible_balance_scale_for_jewellers_1.jpg) | W.carter | CC BY-SA 4.0 |
+| [Dagestani man and woman.jpg](https://commons.wikimedia.org/wiki/File:Dagestani_man_and_woman.jpg) | Sergey Prokudin-Gorsky | Public domain |
+| [Writing in a notebook with a feather pen while enjoying coffee at a desk surrounded by flowers.jpg](https://commons.wikimedia.org/wiki/File:Writing_in_a_notebook_with_a_feather_pen_while_enjoying_coffee_at_a_desk_surrounded_by_flowers.jpg) | Shixart1985 | CC BY 2.0 |
+| [Black bearded man smiling, 2442565.jpg](https://commons.wikimedia.org/wiki/File:Black_bearded_man_smiling,_2442565.jpg) | Leroy Skalstad | CC0 |
