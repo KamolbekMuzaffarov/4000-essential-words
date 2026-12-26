@@ -38,6 +38,8 @@ Eski ko‘rinish `eski-sayt` tarmog‘ida saqlangan.
 
 O‘quvchining belgilari brauzer xotirasida turadi (`re-marks:<bet>`). Kitob va hikoya xatboshilarining `id` si o‘zgarmasin: belgilar shunga bog‘langan.
 
+Google bilan kirgan o‘quvchining belgilari Firebase’da ham turadi (`rasmli-english` loyihasi, Firestore, `users/<uid>/`). Qoidalar `firestore.rules` da, sozlama `js/config.js` da.
+
 ## Manbalar
 
 - 1–30-unitlardagi so‘zlar ro‘yxati va tartibi: Paul Nation, *4000 Essential English Words 1*. Izoh, misol, tarjima va hikoyalar shu sayt uchun yangidan yozilgan, kitob matni va rasmlari yo‘q.
