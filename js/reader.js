@@ -1,30 +1,36 @@
 /* Kitoblar: books and stories as live text. Marker, underline, strike, pen, eraser, notes, bookmarks. */
-import { $, $$, T, crumbs, curly, data, esc, figure, icon, pager, sayBtn, speak, starred, stopAudio, store, toast } from "./lib.js";
+import { $, $$, T, crumbs, curly, data, esc, credit, figure, icon, pager, sayBtn, see, seen, speak, starred, stopAudio, store, toast } from "./lib.js";
 import { change, list, markedPages, newId, onMarks } from "./marks.js";
 import { Ink } from "./ink.js";
 import { bindExercises, exercise } from "./topics.js";
 import { lookup } from "./search.js";
 import { account } from "./account.js";
+import { scheme } from "./schemes.js";
 
 const STORIES = { id: "hikoyalar", title_en: "Thirty Short Stories", title_uz: "O‘ttizta qisqa hikoya" };
 
+const cover = (b, i) => `<span class="cover c${i % 4}">${figure(b.cover, "", { eager: true })}<span><small>${b.level}</small><b lang="en">${T(b.title_en)}</b></span></span>`;
+const readMark = (on) => on ? `<span class="done">${icon("check")}<span class="sr">Ochilgan</span></span>` : "";
+
 export async function booksHome() {
   const ix = await data("index");
-  return `<header class="head with-tools"><div><h1 tabindex="-1">Kitoblar</h1><p class="lead">Oddiy kitobdagidek o‘qing: bo‘yang, tagiga chizing, qalamda chizing, eslatma yozing, xatcho‘p qo‘ying.</p></div><a class="chip" href="#/belgilar">${icon("bookmark")}Mening belgilarim</a></header>
-    <ul class="shelf">${ix.kitob.map((b, i) => `<li><a class="book b${i + 1}" href="#/kitob/${b.id}"><span class="cover">${figure(b.cover, "", { eager: true })}<b lang="en">${T(b.title_en)}</b></span><span class="about"><b>${T(b.title_uz)}</b><span>${T(b.about_uz)}</span><small>${b.chapters} bob, ${b.level} daraja</small></span></a></li>`).join("")}</ul>
-    <section class="block"><h2>${STORIES.title_uz}</h2><p class="lead">Har bir hikoya bitta unitdagi so‘zlar bilan yozilgan.</p>
-      <ol class="tales">${ix.unitlar.map((u) => `<li><a href="#/kitob/hikoyalar/${u.number}">${figure(u.cover)}<span><b lang="en">${T(u.story_en)}</b><span>${T(u.story_uz)}</span></span><small>${u.number}</small></a></li>`).join("")}</ol></section>`;
+  const s = seen();
+  return `<header class="head with-tools"><div><h1 tabindex="-1">Kitoblar</h1><p class="lead">Qog‘oz kitobdagidek o‘qing: bo‘yang, tagiga chizing, qalamda chizing, eslatma yozing, xatcho‘p qo‘ying.</p></div><a class="chip" href="#/belgilar">${icon("bookmark")}Mening belgilarim</a></header>
+    <ul class="shelf">${ix.kitob.map((b, i) => { const n = b.list.filter((c) => s.has(c.id)).length; return `<li><a class="book pane" href="#/kitob/${b.id}">${cover(b, i)}<span class="about"><b>${T(b.title_uz)}</b><span>${T(b.about_uz)}</span><span class="steps" role="img" aria-label="${b.chapters} bobdan ${n} tasi ochilgan">${b.list.map((c) => `<i${s.has(c.id) ? ' class="on"' : ""}></i>`).join("")}</span><small>${b.chapters} bob, ${b.level} daraja</small></span></a></li>`; }).join("")}</ul>
+    <section class="pane block"><div class="sec"><h2>${STORIES.title_uz}</h2><small>Har biri bitta unitdagi so‘zlar bilan yozilgan</small></div>
+      <ol class="tales">${ix.unitlar.map((u) => `<li><a href="#/kitob/hikoyalar/${u.number}">${figure(u.cover)}<span><b lang="en">${T(u.story_en)}</b><span>${T(u.story_uz)}</span></span>${readMark(s.has(`${u.id}-s`))}<small>${u.number}</small></a></li>`).join("")}</ol></section>`;
 }
 
 export async function bookPage(id) {
   const ix = await data("index");
   const b = ix.kitob.find((x) => x.id === id);
   if (!b) return null;
-  const at = Math.max(ix.kitob.indexOf(b), 0) + 1;
+  const s = seen();
+  const next = b.list.find((c) => !s.has(c.id)) || b.list[0];
   return `${crumbs(["#/kitob", "Kitoblar"])}
-    <div class="book-top"><span class="book b${at}"><span class="cover">${figure(b.cover, "", { eager: true })}<b lang="en">${T(b.title_en)}</b></span></span>
-      <div class="head"><h1 tabindex="-1" lang="en">${T(b.title_en)}</h1><p class="lead">${T(b.title_uz)}. ${T(b.about_uz)}</p><a class="btn" href="#/kitob/${b.id}/1">${icon("book-open")}O‘qishni boshlash</a></div></div>
-    <ol class="tales">${b.list.map((c) => `<li><a href="#/kitob/${b.id}/${c.n}">${figure(c.image)}<span><b lang="en">${T(c.title_en)}</b><span>${T(c.title_uz)}</span></span>${list(c.id).some((m) => m.k === "bm") ? icon("bookmark", "filled") : ""}<small>${c.n}</small></a></li>`).join("")}</ol>`;
+    <div class="book-top">${cover(b, ix.kitob.indexOf(b))}
+      <div class="head"><h1 tabindex="-1" lang="en">${T(b.title_en)}</h1><p class="lead">${T(b.title_uz)}. ${T(b.about_uz)}</p><a class="btn" href="#/kitob/${b.id}/${next.n}">${icon("book-open")}${next.n > 1 ? `${next.n}-bobdan davom etish` : "O‘qishni boshlash"}</a></div></div>
+    <section class="pane"><ol class="tales">${b.list.map((c) => `<li><a href="#/kitob/${b.id}/${c.n}">${figure(c.cover)}<span><b lang="en">${T(c.title_en)}</b><span>${T(c.title_uz)}</span></span>${list(c.id).some((m) => m.k === "bm") ? icon("bookmark", "filled") : ""}${readMark(s.has(c.id))}<small>${c.n}</small></a></li>`).join("")}</ol></section>`;
 }
 
 async function chapter(book, n) {
@@ -86,18 +92,19 @@ export async function readerPage(book, n) {
         <article class="page" id="page" lang="en">
           <header class="running"><span>${T(b.title_en)}</span><span>${n} / ${total}</span></header>
           <button type="button" class="ribbon" data-act="bookmark" aria-pressed="false" aria-label="Xatcho‘p" title="Xatcho‘p">${icon("bookmark")}</button>
-          <div class="page-pic" data-at="img">${figure(c.image, "", { eager: true })}</div>
+          <div class="page-pic" data-at="img">${figure(c.photo.big || c.photo.src, "", { eager: true, w: c.photo.w, h: c.photo.h })}</div>
           <h1 tabindex="-1">${T(c.title_en)}</h1><p class="sub" lang="uz">${T(c.title_uz)}</p>
           ${paras.map((p) => `<div class="para" data-p="${p.id}"><p class="txt">${p.toks.map((t, i) => `<span class="w${t.link ? " dict" : ""}" data-i="${i}"${t.link ? ` data-ref="${t.link}"` : ""}>${t.parts.map((x) => x.star ? `<b>${T(x.t)}</b>` : T(x.t)).join("")}</span>${t.space && i < p.toks.length - 1 ? `<span class="sp" data-i="${i}"> </span>` : ""}`).join("")}</p>
             <div class="p-tools" lang="uz"><button type="button" data-act="listen" aria-label="Xatboshini tinglash">${icon("volume-2")}</button><button type="button" data-act="p-uz" aria-label="Xatboshi tarjimasi">${icon("languages")}</button></div>
             <p class="tr" lang="uz">${T(p.uz)}</p><div class="notes" lang="uz"></div></div>`).join("")}
-          <footer class="folio"><span class="owner"></span><span>${n}</span></footer>
+          <div lang="uz">${credit(c.photo)}</div><footer class="folio"><span class="owner"></span><span>${n}</span></footer>
         </article>
       </div>
       <section class="block after"><h2>Tushundingizmi?</h2><ol class="exs">${c.questions.map(exercise).join("")}</ol></section>
       ${pager(n > 1 ? [href(n - 1), "Oldingi bet"] : [book === "hikoyalar" ? "#/kitob" : `#/kitob/${book}`, "Mundarija"], n < total ? [href(n + 1), "Keyingi bet"] : ["#/kitob", "Boshqa kitob"])}
     </div>`;
-  store.set("re-last", JSON.stringify({ href: href(n), en: c.title_en, uz: c.title_uz, book: b.title_uz, image: c.image }));
+  store.set("re-last", JSON.stringify({ href: href(n), en: c.title_en, uz: c.title_uz, book: b.title_uz, image: c.photo.src }));
+  see(c.id);
   return { html, ch, paras };
 }
 
@@ -109,7 +116,7 @@ async function wordStrip(ws) {
     seen.add(ref);
     const d = await data(`lugat/${w.set}`);
     const x = d.words.find((y) => y.id === w.id);
-    if (x) out.push(`<li><button type="button" data-say="${esc(x.en)}"${x.au ? ` data-clip="${x.au}"` : ""}>${figure(x.image, "")}<b lang="en">${T(x.en)}</b><span>${T(x.uz)}</span></button></li>`);
+    if (x) out.push(`<li><button type="button" data-say="${esc(x.en)}"${x.au ? ` data-clip="${x.au}"` : ""}>${x.photo ? figure(x.photo.src) : `<span class="no-pic letter" lang="en">${T(x.en[0])}</span>`}<b lang="en">${T(x.en)}</b><span>${T(x.uz)}</span></button></li>`);
   }
   return out.join("");
 }
@@ -253,7 +260,7 @@ export function bindReader(root, { ch, paras }) {
     const clean = text.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
     const mine = list(page).filter((m) => ["hl", "ul", "st"].includes(m.k) && split(range).some((s) => s.p === m.p && m.a <= s.b && m.b >= s.a));
     const draw = (entry) => {
-      pop.innerHTML = `${entry ? `<a class="pop-word" href="${entry.href}">${figure(entry.i, "", { eager: true })}<span><b lang="en">${T(entry.en)}</b><span>${T(entry.uz)}</span></span></a>` : `<p class="pop-text" lang="en">${esc(clean.length > 70 ? `${clean.slice(0, 68)}…` : clean)}</p>`}
+      pop.innerHTML = `${entry ? `<a class="pop-word" href="${entry.href}">${entry.i ? figure(entry.i, "", { eager: true }) : ""}<span><b lang="en">${T(entry.en)}</b><span>${T(entry.uz)}</span></span></a>` : `<p class="pop-text" lang="en">${esc(clean.length > 70 ? `${clean.slice(0, 68)}…` : clean)}</p>`}
         <div class="pop-row">${sayBtn(clean, entry?.au)}${COLORS.map(([c, l]) => `<button type="button" class="sw hl-${c}" data-do="hl" data-c="${c}" aria-label="${l} rangga bo‘yash"></button>`).join("")}
           <button type="button" data-do="ul" aria-label="Tagiga chizish">${icon("underline")}</button><button type="button" data-do="st" aria-label="Ustidan chizish">${icon("strikethrough")}</button><button type="button" data-do="note" aria-label="Eslatma yozish">${icon("sticky-note")}</button>${mine.length ? `<button type="button" data-do="wipe" aria-label="Belgini olib tashlash">${icon("eraser")}</button>` : ""}</div>`;
       place(pop, w, ws[hi]);
@@ -274,7 +281,7 @@ export function bindReader(root, { ch, paras }) {
     if (w.dataset.ref) {
       const [set, id] = w.dataset.ref.split("/");
       const x = (await data(`lugat/${set}`)).words.find((y) => y.id === id);
-      if (x) entry = { en: x.en, uz: x.uz, i: x.image, au: x.au, href: set.startsWith("unit-") ? `#/unit/${+set.slice(5)}/w/${x.n}` : `#/lugat/${set}/${id}` };
+      if (x) entry = { en: x.en, uz: x.uz, i: x.photo?.src, au: x.au, href: set.startsWith("unit-") ? `#/unit/${+set.slice(5)}/w/${x.n}` : `#/lugat/${set}/${id}` };
     } else entry = await lookup(clean).catch(() => null);
     if (entry && !pop.hidden && sel && sel[0] === lo) draw(entry);
   }
@@ -389,14 +396,14 @@ export function bindReader(root, { ch, paras }) {
 /* ---------- all my marks ---------- */
 export async function marksPage() {
   const ix = await data("index");
-  const where = new Map([...ix.kitob.flatMap((b) => b.list.map((c) => [c.id, { href: `#/kitob/${b.id}/${c.n}`, en: c.title_en, sub: b.title_uz, image: c.image }])),
+  const where = new Map([...ix.kitob.flatMap((b) => b.list.map((c) => [c.id, { href: `#/kitob/${b.id}/${c.n}`, en: c.title_en, sub: b.title_uz, image: c.cover }])),
     ...ix.unitlar.map((u) => [`${u.id}-s`, { href: `#/kitob/hikoyalar/${u.number}`, en: u.story_en, sub: "Qisqa hikoya", image: u.cover }]),
-    ...ix.mavzu.map((m) => [`mavzu-${m.id}`, { href: `#/mavzu/${m.id}`, en: m.title_en, sub: "Mavzu", image: m.image }])]);
+    ...ix.mavzu.map((m) => [`mavzu-${m.id}`, { href: `#/mavzu/${m.id}`, en: m.title_en, sub: "Mavzu", id: m.id }])]);
   const pages = markedPages().map((id) => ({ id, at: where.get(id), ms: list(id) })).filter((p) => p.at && p.ms.length).sort((a, b) => Math.max(...b.ms.map((m) => m.t)) - Math.max(...a.ms.map((m) => m.t)));
   return `${crumbs(["#/kitob", "Kitoblar"])}<header class="head"><h1 tabindex="-1">Mening belgilarim</h1><p class="lead">${account.user ? "Hamma belgilaringiz Google akkauntingizda saqlanadi." : "Belgilar hozir faqat shu brauzerda saqlanadi."} <button class="link" type="button" data-account>Batafsil</button></p></header>
     ${pages.length ? `<ul class="my">${pages.map(({ at, ms }) => {
       const ink = ms.filter((m) => m.k === "ink").length;
-      return `<li><a class="my-head" href="${at.href}">${figure(at.image)}<span><b lang="en">${T(at.en)}</b><span>${T(at.sub)}</span></span>${ms.some((m) => m.k === "bm") ? icon("bookmark", "filled") : ""}</a>
+      return `<li><a class="my-head" href="${at.href}">${at.id ? scheme(at.id) : figure(at.image)}<span><b lang="en">${T(at.en)}</b><span>${T(at.sub)}</span></span>${ms.some((m) => m.k === "bm") ? icon("bookmark", "filled") : ""}</a>
         <ul>${ms.filter((m) => m.q).sort((a, b) => a.p.localeCompare(b.p) || a.a - b.a).map((m) => `<li><span class="${m.k === "hl" ? `hl hl-${m.c}` : m.k}" lang="en">${esc(m.q)}</span>${m.text ? `<p>${esc(m.text)}</p>` : ""}</li>`).join("")}${ink ? `<li class="muted">${icon("pencil")} ${ink} ta qalam chizig‘i</li>` : ""}</ul></li>`;
     }).join("")}</ul>` : `<div class="empty"><p>Hali belgi yo‘q. Kitobni ochib, so‘z ustiga bosing va rang tanlang.</p><a class="btn" href="#/kitob">${icon("book-open")}Kitoblarni ko‘rish</a></div>`}`;
 }

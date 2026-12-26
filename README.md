@@ -18,7 +18,8 @@ Umumiy test, takroriy so‘rash va kunlik natija ataylab qo‘shilmagan. Usullar
 ```
 index.html, css/, js/   sahifa (oddiy HTML/CSS/JS modullar)
 content/                darslar va lug‘atlar (JSON, tools/build_content.py yaratadi)
-art/                    rasm va sxemalar (SVG, o‘sha skript yaratadi)
+js/schemes.js           28 ta mavzu sxemasi (SVG, kod bilan chizilgan)
+tools/pictures.py       qaysi so‘z va bobga qaysi surat tegishli
 images/, audio/         Wikimedia Commons suratlari va so‘zlar talaffuzi
 js/config.js            Google bilan kirish sozlamasi
 tools/                  kontentni yig‘ish skripti va eski lug‘at ma’lumotlari
@@ -40,10 +41,9 @@ O‘quvchining belgilari brauzer xotirasida turadi (`re-marks:<bet>`). Kitob va 
 ## Manbalar
 
 - 1–30-unitlardagi so‘zlar ro‘yxati va tartibi: Paul Nation, *4000 Essential English Words 1*. Izoh, misol, tarjima va hikoyalar shu sayt uchun yangidan yozilgan, kitob matni va rasmlari yo‘q.
-- Chizmalardagi belgilar: Microsoft Fluent Emoji (MIT), `art/LICENSE-fluent-emoji.txt`.
 - Suratlar: Wikimedia Commons, to‘liq ro‘yxat [CREDITS.md](CREDITS.md) da.
 - Talaffuz: [Piper TTS](https://github.com/OHF-Voice/piper1-gpl), `en_US-libritts_r-medium` ([LibriTTS-R](https://www.openslr.org/141/), CC BY 4.0); *throw* so‘zlari [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache-2.0).
-- Shriftlar: Wix Madefor, Literata (OFL). Ikonkalar: [Lucide](https://lucide.dev/) (ISC). Litsenziyalar `LICENSES/` da.
+- Shriftlar: Urbanist, Literata (OFL). Ikonkalar: [Lucide](https://lucide.dev/) (ISC). Litsenziyalar `LICENSES/` da.
 
 ---
 

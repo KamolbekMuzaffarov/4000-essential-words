@@ -1,0 +1,15 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Har kim faqat o‘z belgilarini o‘qiydi va yozadi. Butun betni o‘chirishga ruxsat yo‘q.
+    match /users/{uid}/{kind}/{id} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && kind in ['pages', 'backups']
+        && request.resource.data.json is string
+        && request.resource.data.json.size() < 950000
+        && request.resource.data.t is number
+        && request.resource.data.keys().hasOnly(['json', 't', 'day']);
+    }
+  }
+}

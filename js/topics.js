@@ -1,18 +1,18 @@
 /* Mavzular: grammar topics with a diagram, coloured patterns, typical mistakes, exercises and a drawing task. */
-import { $, T, crumbs, data, esc, figure, icon, norm, pager, sayBtn } from "./lib.js";
+import { $, T, crumbs, data, esc, icon, norm, pager, sayBtn } from "./lib.js";
 import { Ink } from "./ink.js";
 import { change, list } from "./marks.js";
+import { scheme } from "./schemes.js";
 
 export const ROLES = { subject: "Ega", auxiliary: "Yordamchi fe’l", verb: "Asosiy fe’l", object: "To‘ldiruvchi", time: "Vaqt", negative: "Inkor", question: "So‘roq" };
 
 export async function topicsHome() {
   const { mavzu } = await data("index");
   const order = [...new Set(mavzu.map((m) => m.group))];
-  let i = 0;
-  return `<header class="head"><h1 tabindex="-1">Mavzular</h1><p class="lead">Har mavzuda bitta sxema va bitta bosh fikr. Ranglar butun saytda bir xil ma’noni bildiradi:</p>
-      <p class="legend">${Object.entries(ROLES).map(([k, v]) => `<span class="role ${k}">${v}</span>`).join("")}</p></header>
-    ${order.map((g) => { const ms = mavzu.filter((m) => m.group === g); return `<section class="block"><h2>${T(ms[0].group_uz)}</h2><ul class="topics">${ms.map((m) => `
-      <li><a class="topic" href="#/mavzu/${m.id}">${figure(m.image, "", { w: 640, h: 340, eager: i++ < 3 })}<b lang="en">${T(m.title_en)}</b><span>${T(m.title_uz)}, ${m.level}</span></a></li>`).join("")}</ul></section>`; }).join("")}`;
+  return `<header class="head with-tools"><div><h1 tabindex="-1">Mavzular</h1><p class="lead">Har mavzuda bitta sxema va bitta bosh fikr. Rang butun saytda bir xil ma’noni bildiradi.</p></div><p class="badge"><i></i><b>${mavzu.length}</b> ta mavzu</p></header>
+    <p class="legend">${Object.entries(ROLES).map(([k, v]) => `<span class="role ${k}">${v}</span>`).join("")}</p>
+    ${order.map((g) => { const ms = mavzu.filter((m) => m.group === g); return `<section class="block"><div class="sec"><h2>${T(ms[0].group_uz)}</h2><small>${ms.length} ta mavzu</small></div><ul class="topics">${ms.map((m) => `
+      <li><a class="topic pane" href="#/mavzu/${m.id}">${scheme(m.id)}<span><b lang="en">${T(m.title_en)}</b><small>${T(m.title_uz)}</small></span><i class="lvl">${m.level}</i></a></li>`).join("")}</ul></section>`; }).join("")}`;
 }
 
 const blocks = (bs) => `<p class="train" lang="en">${bs.map((b) => `<span class="role ${b.role}">${T(b.text)}</span>`).join("")}</p>`;
@@ -86,8 +86,8 @@ export async function topicPage(id) {
   return { m, html: `${crumbs(["#/mavzu", "Mavzular"], ["#/mavzu", m.group_uz])}
     <article class="lesson">
       <header class="head"><h1 tabindex="-1" lang="en">${T(m.title_en)}</h1><p class="lead">${T(m.title_uz)}. Daraja: ${m.level}.</p></header>
-      <figure class="scheme">${figure(m.image, m.title_uz, { eager: true, w: 640, h: 340 })}<figcaption><mark class="swipe">${T(m.big_idea_uz)}</mark></figcaption></figure>
-      <section class="block"><h2>Qolip</h2><dl class="formulas">${m.formulas.map((f) => `<div><dt>${T(f.label_uz)}</dt><dd>${blocks(f.blocks)}${sayBtn(f.blocks.map((b) => b.text).join(" "))}</dd></div>`).join("")}</dl></section>
+      <figure class="scheme pane">${scheme(m.id, m.title_uz)}<figcaption><small>Bosh fikr</small>${T(m.big_idea_uz)}</figcaption></figure>
+      <section class="block"><h2>Qolip</h2><dl class="formulas pane">${m.formulas.map((f) => `<div><dt>${T(f.label_uz)}</dt><dd>${blocks(f.blocks)}${sayBtn(f.blocks.map((b) => b.text).join(" "))}</dd></div>`).join("")}</dl></section>
       ${m.sections.map((s) => `<section class="block"><h2>${T(s.heading_uz)}</h2>${s.items.map((t) => t.type === "example" ? `<div class="example"><p lang="en">${T(t.en)}</p><p>${T(t.uz)}</p>${sayBtn(t.en)}</div>` : `<p class="text">${T(t.uz)}</p>`).join("")}</section>`).join("")}
       <section class="block"><h2>Ko‘p uchraydigan xatolar</h2><ul class="mistakes">${m.mistakes.map((x) => `<li><p class="no" lang="en">${icon("x")}<s>${T(x.wrong)}</s></p><p class="yes" lang="en">${icon("check")}${T(x.right)}</p><p>${T(x.why_uz)}</p></li>`).join("")}</ul></section>
       <p class="hook wide">${icon(mem[0])}<span><b>${mem[1]}</b> ${T(m.memory.uz)}</span></p>

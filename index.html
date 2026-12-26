@@ -4,28 +4,40 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Rasmli English</title>
-  <meta name="description" content="Ingliz tili o‘zbek o‘quvchilari uchun: rasmli lug‘atlar, sxemali grammatika mavzulari va belgilash mumkin bo‘lgan kitoblar.">
-  <meta name="theme-color" content="#F5F6FB">
+  <meta name="description" content="Ingliz tili o‘zbek o‘quvchilari uchun: suratli lug‘atlar, sxemali grammatika mavzulari va belgilash mumkin bo‘lgan kitoblar.">
+  <meta name="theme-color" content="#efefed">
   <meta property="og:title" content="Rasmli English">
-  <meta property="og:description" content="Rasmli lug‘atlar, sxemali grammatika va belgilash mumkin bo‘lgan kitoblar.">
+  <meta property="og:description" content="Suratli lug‘atlar, sxemali grammatika va belgilash mumkin bo‘lgan kitoblar.">
   <meta property="og:image" content="https://kamolbekmuzaffarov.github.io/4000-essential-words/icons/icon-512.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Rasmli English">
-  <link rel="preload" href="fonts/wix-madefor-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/urbanist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/site.css">
   <script>try{document.documentElement.dataset.theme=localStorage.getItem("re-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}</script>
   <script type="module" src="js/app.js"></script>
 </head>
 <body>
   <a class="skip" href="#main" onclick="document.getElementById('main').focus();return false">Asosiy qismga o‘tish</a>
+  <svg class="defs" width="0" height="0" aria-hidden="true"><defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect class="hatch-l" width="2.4" height="8"/></pattern></defs></svg>
+
   <header class="top">
-    <a class="brand" href="#/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#232B52"/><path d="M7 21.5h18" stroke="#FFC53D" stroke-width="7" stroke-linecap="round"/><path d="M11 8.5h10M11 15.5h8M11 22.5h10M11 8.5v14" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none"/></svg><span>Rasmli English</span></a>
-    <nav aria-label="Bo‘limlar"><a href="#/lugat" data-nav="lugat">Lug‘atlar</a><a href="#/mavzu" data-nav="mavzu">Mavzular</a><a href="#/kitob" data-nav="kitob">Kitoblar</a></nav>
-    <div class="top-end"><button class="round wide-only" type="button" data-search data-icon="search" aria-label="Qidirish"></button><button class="round" type="button" data-theme-btn aria-label="Tungi rejim"></button><button class="round" type="button" data-account id="me" data-icon="user" aria-label="Akkaunt va belgilar"></button></div>
+    <a class="brand" href="#/"><svg viewBox="0 0 40 40" aria-hidden="true"><rect class="mk-b" width="40" height="40" rx="13"/><path class="mk-f" d="M13 11h9.5a6.5 6.5 0 0 1 2.6 12.45L29 29.5h-5.4l-3.3-5.6H17.8v5.6H13zM17.8 15.2v4.7h4.4a2.35 2.35 0 0 0 0-4.7z"/></svg><span><b>Rasmli English</b><small>So‘z, qoida va kitob</small></span></a>
+    <nav aria-label="Bo‘limlar"><a href="#/" data-nav="">Bosh sahifa</a><a href="#/lugat" data-nav="lugat">Lug‘atlar</a><a href="#/mavzu" data-nav="mavzu">Mavzular</a><a href="#/kitob" data-nav="kitob">Kitoblar</a></nav>
+    <div class="top-end"><button class="find" type="button" data-search data-icon="search"><span>Qidirish</span><kbd>/</kbd></button><button class="round narrow-only" type="button" data-theme-btn aria-label="Tungi rejim"></button><button class="round me" type="button" data-account id="me" data-icon="user" aria-label="Akkaunt va belgilar"></button></div>
   </header>
+
+  <nav class="dock" aria-label="Tezkor tugmalar">
+    <button type="button" data-search data-icon="search" data-tip="Qidirish" aria-label="Qidirish"></button>
+    <a href="#/belgilar" data-dock="belgilar" data-icon="bookmark" data-tip="Mening belgilarim" aria-label="Mening belgilarim"></a>
+    <a href="#/verbs" data-dock="verbs" data-icon="table" data-tip="Noto‘g‘ri fe’llar" aria-label="Noto‘g‘ri fe’llar"></a>
+    <a href="#/phrases" data-dock="phrases" data-icon="message-circle" data-tip="Kundalik savollar" aria-label="Kundalik savollar"></a>
+    <i></i>
+    <a href="#/eslab" data-dock="eslab" data-icon="brain" data-tip="Qanday esda qoladi?" aria-label="Qanday esda qoladi?"></a>
+    <button type="button" data-theme-btn data-tip="Tungi yoki kunduzgi rejim" aria-label="Tungi rejim"></button>
+  </nav>
 
   <main id="main" tabindex="-1"><noscript><p>Saytni ko‘rish uchun brauzerda JavaScript yoqilgan bo‘lishi kerak.</p></noscript></main>
 
@@ -35,7 +47,7 @@
   </footer>
 
   <nav class="tabs" aria-label="Bo‘limlar (telefon)">
-    <a href="#/" data-nav="" data-icon="house"><span>Bosh</span></a><a href="#/lugat" data-nav="lugat" data-icon="shapes"><span>Lug‘atlar</span></a><a href="#/mavzu" data-nav="mavzu" data-icon="map"><span>Mavzular</span></a><a href="#/kitob" data-nav="kitob" data-icon="book-open"><span>Kitoblar</span></a><button type="button" data-search data-icon="search"><span>Qidiruv</span></button>
+    <a href="#/" data-nav="" data-icon="house"><span>Bosh</span></a><a href="#/lugat" data-nav="lugat" data-icon="layout-grid"><span>Lug‘at</span></a><a href="#/mavzu" data-nav="mavzu" data-icon="route"><span>Mavzu</span></a><a href="#/kitob" data-nav="kitob" data-icon="book-open"><span>Kitob</span></a><button type="button" data-search data-icon="search"><span>Izlash</span></button>
   </nav>
 
   <dialog id="word" aria-label="So‘z"><button class="round close" type="button" data-close-word data-icon="x" aria-label="Yopish"></button><div class="wd"></div></dialog>

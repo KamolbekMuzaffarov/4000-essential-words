@@ -76,7 +76,7 @@ async function show() {
   };
 }
 
-const hit = (h) => `<li><a href="${HREF[h.t](h.ref)}">${h.i ? figure(h.i) : `<span class="ph">${icon("list")}</span>`}<span><b lang="en">${T(h.en)}</b><span>${T(h.uz)}</span></span><small>${T(h.where)}</small></a></li>`;
+const hit = (h) => `<li><a href="${HREF[h.t](h.ref)}">${h.i ? figure(h.i) : `<span class="ph">${icon({ mavzu: "route", fel: "table" }[h.t] || "list")}</span>`}<span><b lang="en">${T(h.en)}</b><span>${T(h.uz)}</span></span><small>${T(h.where)}</small></a></li>`;
 
 export function openSearch() {
   const d = dlg();
