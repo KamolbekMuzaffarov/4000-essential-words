@@ -1,11 +1,13 @@
-/* Offline support. Pages, code and word data come from the network first, so words pushed
-   to GitHub show up on the next open; pictures and audio are served from cache and refreshed
-   in the background. */
-const VERSION = "ew1-v5";
-const CORE = ["./", "index.html", "styles.css", "app.js", "data/words.js", "data/verbs.js", "data/phrases.js", "data/vocab.js", "favicon.svg", "manifest.webmanifest", "icons/icon-192.png"];
+/* Offline support. Pages, code and lessons come from the network first, so a push to GitHub shows up on the
+   next open. Pictures, fonts and audio come from the cache and are refreshed in the background. */
+const VERSION = "re1-v1";
+const CORE = ["./", "index.html", "css/site.css", "favicon.svg", "manifest.webmanifest", "icons/icon-192.png",
+  ...["app", "lib", "icons", "words", "verbs", "topics", "reader", "marks", "ink", "search", "account", "config"].map((f) => `js/${f}.js`),
+  "content/index.json", "content/search.json",
+  ...["display-latin-wght-normal", "text-latin-400-normal", "text-latin-600-normal"].map((f) => `fonts/wix-madefor-${f}.woff2`)];
 
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(VERSION).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(VERSION).then((c) => c.addAll(CORE.map((u) => new Request(u, { cache: "no-cache" })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", (e) => {
@@ -14,29 +16,28 @@ self.addEventListener("activate", (e) => {
     .then(() => self.clients.claim()));
 });
 
-const isMedia = (url) => /\/(images|audio|icons)\//.test(url.pathname);
+const isMedia = (url) => /\/(art|images|audio|icons|fonts)\//.test(url.pathname);
 
 self.addEventListener("fetch", (e) => {
   const req = e.request;
   if (req.method !== "GET") return;
   const url = new URL(req.url);
-  if (url.origin !== location.origin) return;           // fonts etc. go straight to the network
+  if (url.origin !== location.origin) return;
   if (req.headers.has("range")) return;                 // let the browser stream audio ranges itself
 
   if (isMedia(url)) {
-    // cache first, refresh in the background
     e.respondWith(caches.open(VERSION).then(async (c) => {
       const hit = await c.match(req);
-      const fresh = fetch(req).then((res) => { if (res.ok) c.put(req, res.clone()); return res; }).catch(() => hit);
-      return hit || fresh;
+      const fresh = fetch(req).then((res) => { if (res.ok) c.put(req, res.clone()); return res; });
+      if (hit) { fresh.catch(() => {}); return hit; }
+      return fresh;
     }));
     return;
   }
-  // network first for pages, code and data
   e.respondWith(fetch(req, { cache: "no-cache" })
     .then((res) => {
       if (res.ok) { const copy = res.clone(); caches.open(VERSION).then((c) => c.put(req, copy)); }
       return res;
     })
-    .catch(() => caches.match(req, { ignoreSearch: true }).then((hit) => hit || caches.match("index.html"))));
+    .catch(() => caches.match(req, { ignoreSearch: true }).then((hit) => hit || (req.mode === "navigate" ? caches.match("index.html") : Response.error()))));
 });
