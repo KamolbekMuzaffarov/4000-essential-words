@@ -31,9 +31,15 @@ function draw() {
 export function openAccount() {
   const dlg = $("#sheet");
   draw();
+  // loaded before the click: a browser blocks the Google window if it opens too long after it
+  if (FIREBASE && !embedded) load().then(() => dlg.open && draw()).catch((e) => console.error(e));
   dlg.onclick = async (e) => {
     const a = e.target.closest("[data-a]")?.dataset.a;
-    if (a === "in") { try { await (await load()).signIn(); draw(); } catch (err) { console.error(err); toast("Kirib bo‘lmadi. Yana bir bor urinib ko‘ring."); } }
+    if (a === "in") { try { await (await load()).signIn(); draw(); } catch (err) {
+      if (/popup-closed|cancelled-popup/.test(err.code)) return;
+      console.error(err);
+      toast(err.code === "auth/popup-blocked" ? "Brauzer Google oynasini to‘sdi. Qalqib chiquvchi oynaga ruxsat bering." : "Kirib bo‘lmadi. Yana bir bor urinib ko‘ring.");
+    } }
     if (a === "out") { try { await (await load()).signOut(); draw(); } catch { toast("Chiqib bo‘lmadi. Internetni tekshiring."); } }
     if (a === "save") {
       const url = URL.createObjectURL(new Blob([JSON.stringify({ app: "rasmli-english", v: 1, pages: exportAll() })], { type: "application/json" }));

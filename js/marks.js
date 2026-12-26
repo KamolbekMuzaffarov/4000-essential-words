@@ -58,6 +58,13 @@ export function merge(page, incoming, from = "cloud") {
   return changed;
 }
 
+/* Removes a page from this browser only (after signing out). */
+export function forget(page) {
+  store.del(PREFIX + page);
+  pages.delete(page);
+  listeners.forEach((fn) => fn(page, "cloud", true));
+}
+
 export const markedPages = () => store.keys().filter((k) => k.startsWith(PREFIX)).map((k) => k.slice(PREFIX.length));
 export const exportAll = () => Object.fromEntries(markedPages().map((p) => [p, read(p)]));
 

@@ -1,8 +1,8 @@
 /* Offline support. Pages, code and lessons come from the network first, so a push to GitHub shows up on the
    next open. Pictures, fonts and audio come from the cache and are refreshed in the background. */
-const VERSION = "re1-v1";
+const VERSION = "re1-v2";
 const CORE = ["./", "index.html", "css/site.css", "favicon.svg", "manifest.webmanifest", "icons/icon-192.png",
-  ...["app", "lib", "icons", "words", "verbs", "topics", "reader", "marks", "ink", "search", "account", "config"].map((f) => `js/${f}.js`),
+  ...["app", "lib", "icons", "words", "verbs", "topics", "reader", "marks", "ink", "search", "account", "config", "cloud", "vendor/firebase"].map((f) => `js/${f}.js`),
   "content/index.json", "content/search.json",
   ...["display-latin-wght-normal", "text-latin-400-normal", "text-latin-600-normal"].map((f) => `fonts/wix-madefor-${f}.woff2`)];
 
