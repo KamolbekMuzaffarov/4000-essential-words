@@ -2,63 +2,46 @@
 <html lang="uz">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Essential Words 1 — rasmli lug‘at</title>
-  <meta name="description" content="4000 Essential English Words 1: 1–30-unitlardagi 600 ta so‘z rasmi, talaffuzi va o‘zbekcha tarjimasi bilan, 86 ta noto‘g‘ri fe’l guruhlarga bo‘lingan holda, hayotda ishlatiladigan 50 ta savol va ularga ijobiy va salbiy qisqa javoblar, hamda darslikning 3-, 6- va 9-unitlari lug‘ati (Vocabulary).">
-  <meta name="theme-color" content="#E3E8E0">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Rasmli English</title>
+  <meta name="description" content="Ingliz tili o‘zbek o‘quvchilari uchun: rasmli lug‘atlar, sxemali grammatika mavzulari va belgilash mumkin bo‘lgan kitoblar.">
+  <meta name="theme-color" content="#F5F6FB">
+  <meta property="og:title" content="Rasmli English">
+  <meta property="og:description" content="Rasmli lug‘atlar, sxemali grammatika va belgilash mumkin bo‘lgan kitoblar.">
+  <meta property="og:image" content="https://kamolbekmuzaffarov.github.io/4000-essential-words/icons/icon-512.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-  <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-title" content="Essential Words">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&family=Caveat:wght@500..700&display=swap">
-  <link rel="stylesheet" href="styles.css">
-  <script src="data/words.js" defer></script>
-  <script src="data/verbs.js" defer></script>
-  <script src="data/phrases.js" defer></script>
-  <script src="data/vocab.js" defer></script>
-  <script src="app.js" defer></script>
+  <meta name="apple-mobile-web-app-title" content="Rasmli English">
+  <link rel="preload" href="fonts/wix-madefor-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem("re-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}</script>
+  <script type="module" src="js/app.js"></script>
 </head>
 <body>
-  <a class="skip" href="#main">Asosiy qismga o‘tish</a>
-
-  <header class="masthead">
-    <div class="masthead__inner">
-      <a class="brand" href="#/" aria-label="Bosh sahifa: Essential Words 1">
-        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
-          <rect x="3" y="6" width="26" height="20" rx="2.5" fill="#fff" stroke="currentColor" stroke-width="2"/>
-          <path d="M3 12h26" stroke="#E2596B" stroke-width="2"/>
-          <path d="M8 18h11M8 22h7" stroke="#1D3FA6" stroke-width="2" stroke-linecap="round"/>
-          <rect x="7" y="7.5" width="12" height="3.5" fill="#FFE15A"/>
-        </svg>
-        <span class="brand__text">Essential Words <b>1</b></span>
-      </a>
-      <nav class="unitnav" aria-label="Unitlar">
-        <ol class="unitnav__list" id="unitnav"></ol>
-      </nav>
-      <a class="masthead__link masthead__link--first" href="#/vocab" data-view="vocab"><span class="lg">Vocabulary</span><span class="sm" aria-hidden="true">Vocab</span></a>
-      <a class="masthead__link" href="#/phrases" data-view="phrases"><span class="lg">Hayotiy so‘zlar</span><span class="sm" aria-hidden="true">Savollar</span></a>
-      <a class="masthead__link" href="#/verbs" data-view="verbs"><span class="lg">Noto‘g‘ri fe’llar</span><span class="sm" aria-hidden="true">Fe’llar</span></a>
-    </div>
+  <a class="skip" href="#main" onclick="document.getElementById('main').focus();return false">Asosiy qismga o‘tish</a>
+  <header class="top">
+    <a class="brand" href="#/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#232B52"/><path d="M7 21.5h18" stroke="#FFC53D" stroke-width="7" stroke-linecap="round"/><path d="M11 8.5h10M11 15.5h8M11 22.5h10M11 8.5v14" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none"/></svg><span>Rasmli English</span></a>
+    <nav aria-label="Bo‘limlar"><a href="#/lugat" data-nav="lugat">Lug‘atlar</a><a href="#/mavzu" data-nav="mavzu">Mavzular</a><a href="#/kitob" data-nav="kitob">Kitoblar</a></nav>
+    <div class="top-end"><button class="round wide-only" type="button" data-search data-icon="search" aria-label="Qidirish"></button><button class="round" type="button" data-theme-btn aria-label="Tungi rejim"></button><button class="round" type="button" data-account id="me" data-icon="user" aria-label="Akkaunt va belgilar"></button></div>
   </header>
 
-  <main id="main" tabindex="-1">
-    <noscript><p class="noscript">Lug‘atni ko‘rish uchun brauzerda JavaScript yoqilgan bo‘lishi kerak.</p></noscript>
-  </main>
+  <main id="main" tabindex="-1"><noscript><p>Saytni ko‘rish uchun brauzerda JavaScript yoqilgan bo‘lishi kerak.</p></noscript></main>
 
-  <dialog id="practice" class="practice" aria-labelledby="practice-title" closedby="any"></dialog>
-
-  <footer class="footer">
-    <div class="footer__inner">
-      <p class="footer__note">So‘zlar: <i>4000 Essential English Words 1</i> (Paul Nation). Rasmlar Wikimedia Commons’dan olingan; muallif va litsenziyani har bir rasm burchagidagi belgi orqali ko‘rish mumkin. Talaffuz yozuvlari Piper va Kokoro TTS bilan tayyorlangan (LibriTTS-R ovozi, CC BY 4.0).</p>
-      <p class="footer__app"><a href="https://github.com/KamolbekMuzaffarov/4000-essential-words/releases/latest/download/EssentialWords.apk"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>Android ilovasini yuklab olish (APK)</a></p>
-      <p class="footer__credit">
-        <a class="footer__author" href="https://kamolbek.com" target="_blank" rel="noopener" title="kamolbek.com saytini ochish">created by Kamolbek Muzaffarov<svg class="footer__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
-      </p>
-    </div>
+  <footer class="foot">
+    <p><a href="#/haqida">Sayt haqida va manbalar</a><a href="#/eslab">Qanday esda qoladi?</a><a href="https://github.com/KamolbekMuzaffarov/4000-essential-words/releases/latest/download/EssentialWords.apk">Android ilovasi (APK)</a></p>
+    <p><a href="https://kamolbek.com" target="_blank" rel="noopener">created by Kamolbek Muzaffarov</a></p>
   </footer>
+
+  <nav class="tabs" aria-label="Bo‘limlar (telefon)">
+    <a href="#/" data-nav="" data-icon="house"><span>Bosh</span></a><a href="#/lugat" data-nav="lugat" data-icon="shapes"><span>Lug‘atlar</span></a><a href="#/mavzu" data-nav="mavzu" data-icon="map"><span>Mavzular</span></a><a href="#/kitob" data-nav="kitob" data-icon="book-open"><span>Kitoblar</span></a><button type="button" data-search data-icon="search"><span>Qidiruv</span></button>
+  </nav>
+
+  <dialog id="word" aria-label="So‘z"><button class="round close" type="button" data-close-word data-icon="x" aria-label="Yopish"></button><div class="wd"></div></dialog>
+  <dialog id="search" aria-label="Qidiruv"><div class="se-top"><label data-icon="search"><span class="sr">Qidirish</span><input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Inglizcha yoki o‘zbekcha" enterkeyhint="search"></label><button class="link" type="button" data-close>Yopish</button></div><div id="hits" aria-live="polite"></div></dialog>
+  <dialog id="sheet" aria-label="Oyna"></dialog>
+  <div id="pop" class="pop" role="dialog" aria-label="So‘z va belgilash" hidden></div>
+  <div id="toast" role="status"></div>
 </body>
 </html>
