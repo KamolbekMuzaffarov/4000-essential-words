@@ -111,7 +111,7 @@ const about = () => `
   <header class="head"><h1 tabindex="-1">Sayt haqida</h1></header>
   <div class="prose pane">
     <p>Hikoyalar, kitobchalar, misollar, izohlar, sxemalar va mashqlar shu sayt uchun yozilgan.</p>
-    <p lang="en">Content by <a href="https://t.me/Lily_0222" target="_blank" rel="noopener">Sunnatova Nilufar</a></p>
+    <p class="by" lang="en"><a href="https://t.me/Lily_0222" target="_blank" rel="noopener">Content by <b>Sunnatova Nilufar</b></a><a href="https://kamolbek.com" target="_blank" rel="noopener">Created by <b>Kamolbek Muzaffarov</b></a></p>
     <h2>So‘zlar qayerdan</h2>
     <p>1–30-unitlardagi so‘zlar ro‘yxati Paul Nation’ning <i lang="en">4000 Essential English Words 1</i> kitobidagi tartibda. Kitobning matni, hikoyalari va rasmlari saytda yo‘q. “Mening uyim”, “Qiziqish va hordiq” va “Maktab hayoti” so‘zlari maktab darsligi mavzulari bo‘yicha tanlangan.</p>
     <h2>Rasm va ovoz</h2>
