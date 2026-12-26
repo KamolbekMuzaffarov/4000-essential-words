@@ -1,4 +1,4 @@
-/* Rasmli English: router and page frame. Plain HTML/CSS/JS modules, no build step for the pages.
+/* LevelUp: router and page frame. Plain HTML/CSS/JS modules, no build step for the pages.
    #/  #/lugat[/<set>[/<word>]]  #/unit/N[/w/<word>]  #/vocab[/U[/w/N]]  #/verbs[/<group>]  #/phrases[/N]
    #/mavzu[/<topic>]  #/kitob[/<book>[/<page>]]  #/belgilar  #/eslab  #/haqida */
 import { $, $$, T, data, esc, figure, icon, sayBtn, seen, segment, speak, stopAudio, store } from "./lib.js";
@@ -44,7 +44,7 @@ async function home() {
   const demo = DEMO.map((id) => ix.mavzu.find((m) => m.id === id));
   const verbs = V.stages.flatMap((s) => s.groups).filter((g) => /\[/.test(g.verbs[0].v2)).slice(0, 5).map((g) => [g, g.verbs[0]]);
   const forms = (x) => T(x).replace(/\[([^\]]+)\]/g, "<mark>$1</mark>");
-  return { title: "Rasmli English", html: `
+  return { title: "LevelUp", html: `
     <header class="head with-tools"><div><h1 tabindex="-1">Bugun nimani o‘rganamiz?</h1></div>
       ${last ? `<a class="resume" href="${esc(last.href)}">${figure(last.image)}<span><small>Davom ettirish</small><b lang="en">${T(last.en)}</b></span>${icon("arrow-right")}</a>` : `<p class="badge"><i></i><b>${words}</b> ta so‘z</p>`}</header>
     <section class="tiles" aria-label="Bo‘limlar">
@@ -183,7 +183,7 @@ async function route() {
     current = failed ? null : key;
     coll = p.coll || null;
     if (parts[0] === "unit") store.set("re-unit", String(parseInt(parts[1], 10)));
-    document.title = p.title === "Rasmli English" ? p.title : `${p.title} · Rasmli English`;
+    document.title = p.title === "LevelUp" ? p.title : `${p.title} · LevelUp`;
     if (!word) { window.scrollTo(0, 0); if (!first) $("h1", root)?.focus({ preventScroll: true }); }
     leave = p.bind?.(root) || null;
     const top = ["unit", "vocab", "verbs", "phrases"].includes(parts[0]) ? "lugat" : parts[0] === "belgilar" ? "kitob" : parts[0] || "";

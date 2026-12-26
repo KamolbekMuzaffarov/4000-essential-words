@@ -1,4 +1,4 @@
-# Rasmli English
+# LevelUp
 
 Ingliz tili o‘zbek o‘quvchilari uchun: rasmli lug‘atlar, sxemali grammatika mavzulari va belgilash mumkin bo‘lgan kitoblar.
 
