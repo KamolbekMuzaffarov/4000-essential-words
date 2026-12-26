@@ -49,4 +49,6 @@ Google bilan kirgan o‘quvchining belgilari Firebase’da ham turadi (`rasmli-e
 
 ---
 
+Content by [Sunnatova Nilufar](https://t.me/Lily_0222)
+
 created by [Kamolbek Muzaffarov](https://kamolbek.com)
