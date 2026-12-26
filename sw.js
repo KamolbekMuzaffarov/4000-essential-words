@@ -1,7 +1,7 @@
 /* Offline support. Pages, code and lessons come from the network first, so a push to GitHub shows up on the
    next open. Pictures, fonts and audio come from the cache and are refreshed in the background. */
-const VERSION = "re2-v1";
-const CORE = ["./", "index.html", "css/site.css", "favicon.svg", "manifest.webmanifest", "icons/icon-192.png",
+const VERSION = "re2-v2";
+const CORE = ["./", "index.html", "css/site.css", "icons/mark.svg", "manifest.webmanifest", "icons/mark-192.png",
   ...["app", "lib", "icons", "schemes", "words", "verbs", "topics", "reader", "marks", "ink", "search", "account", "config", "cloud", "vendor/firebase"].map((f) => `js/${f}.js`),
   "content/index.json", "content/search.json",
   "fonts/urbanist-latin-wght-normal.woff2", "fonts/literata-latin-wght-normal.woff2"];
