@@ -68,16 +68,20 @@ jobs:
             [ "$i" = 3 ] && exit 1
             sleep $((i * 30))
           done
-          cp app/build/outputs/apk/release/app-release.apk "$GITHUB_WORKSPACE/EssentialWords.apk"
+          cp app/build/outputs/apk/release/app-release.apk "$GITHUB_WORKSPACE/LevelUp.apk"
+          # the old file name still works in links people already have
+          cp "$GITHUB_WORKSPACE/LevelUp.apk" "$GITHUB_WORKSPACE/EssentialWords.apk"
 
       - name: Publish to the android-app release
         uses: softprops/action-gh-release@v2
         with:
           tag_name: android-app
-          name: Essential Words — Android ilovasi
+          name: LevelUp — Android ilovasi
           body: |
             Telefoningizga yuklab oling va o‘rnating (Sozlamalarda "noma'lum manbalardan o‘rnatish"ga ruxsat bering).
             Ilova saytni ochadi, shuning uchun yangi so‘zlar GitHub’ga qo‘shilishi bilan ilovada ham ko‘rinadi.
             Qurilgan versiya: 1.${{ github.run_number }}
-          files: EssentialWords.apk
+          files: |
+            LevelUp.apk
+            EssentialWords.apk
           make_latest: true

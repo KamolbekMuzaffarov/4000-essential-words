@@ -1,6 +1,6 @@
-# Essential Words — Android ilovasi
+# LevelUp — Android ilovasi
 
-Ilova GitHub Pages’dagi saytni ochadi: https://kamolbekmuzaffarov.github.io/4000-essential-words/
+Ilova GitHub Pages’dagi saytni ochadi: https://kamolbekmuzaffarov.github.io/LevelUp/
 
 Shuning uchun saytga yangi so‘z yoki rasm qo‘shib GitHub’ga push qilsangiz, ilovada ham darhol ko‘rinadi:
 ilova har ochilganda (va fondan qaytganda) yangi versiyani tekshiradi. APK’ni qayta qurish faqat
@@ -9,8 +9,8 @@ ilovaning o‘zi (ikonka, nom, sozlamalar) o‘zgarganda kerak.
 ## APK qayerdan olinadi
 
 `mobile/` papkasi o‘zgarsa, GitHub Actions APK’ni avtomatik quradi va **Releases → android-app** ga
-`EssentialWords.apk` qilib joylaydi:
-https://github.com/KamolbekMuzaffarov/4000-essential-words/releases/latest/download/EssentialWords.apk
+`LevelUp.apk` qilib joylaydi:
+https://github.com/KamolbekMuzaffarov/LevelUp/releases/latest/download/LevelUp.apk
 
 Qo‘lda qurish: GitHub → Actions → “Android APK” → Run workflow.
 
