@@ -1,6 +1,6 @@
 /* Offline support. Pages, code and lessons come from the network first, so a push to GitHub shows up on the
    next open. Pictures, fonts and audio come from the cache and are refreshed in the background. */
-const VERSION = "re2-v4";
+const VERSION = "re2-v5";
 const CORE = ["./", "index.html", "css/site.css", "icons/mark.svg", "manifest.webmanifest", "icons/mark-192.png",
   ...["app", "lib", "icons", "schemes", "words", "verbs", "topics", "reader", "marks", "ink", "search", "account", "config", "cloud", "vendor/firebase"].map((f) => `js/${f}.js`),
   "content/index.json", "content/search.json",
@@ -12,7 +12,7 @@ self.addEventListener("install", (e) => {
 
 self.addEventListener("activate", (e) => {
   e.waitUntil(caches.keys()
-    .then((keys) => Promise.all(keys.filter((k) => k !== VERSION).map((k) => caches.delete(k))))
+    .then((keys) => Promise.all(keys.filter((k) => /^re\d+-v/.test(k) && k !== VERSION).map((k) => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 

@@ -114,7 +114,7 @@ const about = () => `
     <h2>So‘zlar qayerdan</h2>
     <p>1–30-unitlardagi so‘zlar ro‘yxati Paul Nation’ning <i lang="en">4000 Essential English Words 1</i> kitobidagi tartibda. Kitobning matni, hikoyalari va rasmlari saytda yo‘q. “Mening uyim”, “Qiziqish va hordiq” va “Maktab hayoti” so‘zlari maktab darsligi mavzulari bo‘yicha tanlangan.</p>
     <h2>Rasm va ovoz</h2>
-    <p>Hamma suratlar Wikimedia Commons’dan olingan. Muallifi va litsenziyasi surat ochilganda ostida hamda <a href="https://github.com/KamolbekMuzaffarov/4000-essential-words/blob/main/CREDITS.md" target="_blank" rel="noopener">to‘liq ro‘yxatda</a> yozilgan. Suratlarning bir qismi to‘g‘ridan-to‘g‘ri Wikimedia serveridan ochiladi. Yozib olingan talaffuz Piper va Kokoro bilan tayyorlangan (LibriTTS-R ovozi, CC BY 4.0). Boshqa matnlarni brauzer ovozi o‘qiydi.</p>
+    <p>Hamma suratlar Wikimedia Commons’dan olingan. Muallifi va litsenziyasi surat ochilganda ostida hamda <a href="https://github.com/KamolbekMuzaffarov/LevelUp/blob/main/CREDITS.md" target="_blank" rel="noopener">to‘liq ro‘yxatda</a> yozilgan. Suratlarning bir qismi to‘g‘ridan-to‘g‘ri Wikimedia serveridan ochiladi. Yozib olingan talaffuz Piper va Kokoro bilan tayyorlangan (LibriTTS-R ovozi, CC BY 4.0). Boshqa matnlarni brauzer ovozi o‘qiydi.</p>
     <p>Shriftlar: Urbanist va Literata (OFL). Tugma belgilari: Lucide (ISC).</p>
   </div>`;
 

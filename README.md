@@ -2,7 +2,7 @@
 
 Ingliz tili o‘zbek o‘quvchilari uchun: rasmli lug‘atlar, sxemali grammatika mavzulari va belgilash mumkin bo‘lgan kitoblar.
 
-**Sayt:** https://kamolbekmuzaffarov.github.io/4000-essential-words/
+**Sayt:** https://kamolbekmuzaffarov.github.io/LevelUp/
 
 ## Bo‘limlar
 
